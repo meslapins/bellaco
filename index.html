@@ -7,10 +7,21 @@
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://images.unsplash.com data:; connect-src https://formspree.io; frame-src https://www.google.com https://maps.google.com; form-action https://formspree.io; base-uri 'self';">
     <title>Bella & Co — Bellement toi. Simplement !</title>
+
+    <!-- PWA Meta Tags -->
+    <meta name="theme-color" content="#B8954F">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Bella & Co">
+    <link rel="apple-touch-icon" href="data:image/png;base64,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">
+
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@400;600;700&display=swap&subset=latin" rel="stylesheet">
+
     <style>
+        /* ===== CUSTOM PROPERTIES ===== */
         :root {
             --gold: #B8954F;
             --gold-dark: #9A7A3D;
@@ -28,7 +39,7 @@
             --error: #E74C3C;
             --success: #1DA851;
             --overlay: rgba(0, 0, 0, 0.5);
-            --hero-overlay: rgba(0, 0, 0, 0.35);
+            --hero-overlay: rgba(0, 0, 0, 0.45);
             --radius-sm: 4px;
             --radius-md: 8px;
             --radius-lg: 12px;
@@ -47,6 +58,8 @@
             --panel-width: 380px;
             --safe-bottom: env(safe-area-inset-bottom, 0px);
         }
+
+        /* ===== RESET & BASE ===== */
         *,
         *::before,
         *::after {
@@ -90,6 +103,8 @@
             font-family: var(--font-body);
             font-size: 0.95rem;
         }
+
+        /* ===== TYPOGRAPHY ===== */
         .section-title {
             font-family: var(--font-display);
             font-size: clamp(1.6rem, 4vw, 2.4rem);
@@ -113,13 +128,15 @@
             margin: 20px auto 40px;
             border-radius: 1px;
         }
+
+        /* ===== BUTTONS (max 4px radius) ===== */
         .btn {
             display: inline-flex;
             align-items: center;
             justify-content: center;
             gap: 8px;
             padding: 13px 22px;
-            border-radius: var(--radius-sm);
+            border-radius: 4px;
             font-weight: 600;
             font-size: 0.9rem;
             letter-spacing: 0.2px;
@@ -128,7 +145,6 @@
             min-height: 44px;
             min-width: 44px;
             max-width: 100%;
-            border-radius: 4px;
         }
         .btn-primary {
             background: var(--whatsapp);
@@ -163,6 +179,8 @@
             font-size: 0.8rem;
             min-height: 36px;
         }
+
+        /* ===== SKIP LINK ===== */
         .skip-link {
             position: fixed;
             top: -100px;
@@ -179,6 +197,8 @@
         .skip-link:focus {
             top: 16px;
         }
+
+        /* ===== NOSCRIPT ===== */
         .noscript-banner {
             background: #FFF3CD;
             color: #856404;
@@ -187,6 +207,8 @@
             font-size: 0.85rem;
             font-weight: 500;
         }
+
+        /* ===== NAVIGATION ===== */
         .nav {
             position: fixed;
             top: 0;
@@ -279,6 +301,8 @@
         .hamburger.active span:nth-child(3) {
             transform: rotate(-45deg) translate(5px, -5px);
         }
+
+        /* ===== MOBILE MENU ===== */
         .mobile-overlay {
             position: fixed;
             inset: 0;
@@ -322,6 +346,8 @@
         .mobile-menu a:hover {
             color: var(--gold);
         }
+
+        /* ===== LANGUAGE TOGGLE ===== */
         .lang-toggle {
             display: flex;
             gap: 4px;
@@ -359,11 +385,11 @@
         }
         .desktop-lang {
             display: none;
-            margin-right: 0;
         }
         .mobile-lang {
             display: flex;
-            margin-right: 12px;
+            margin-left: auto;
+            margin-right: 8px;
         }
         .mobile-lang button {
             width: 40px;
@@ -383,7 +409,6 @@
         @media (min-width: 1024px) {
             .desktop-lang {
                 display: flex;
-                margin-left: 0;
             }
             .desktop-lang button {
                 border-radius: 4px;
@@ -403,6 +428,8 @@
                 display: none;
             }
         }
+
+        /* ===== HERO ===== */
         .hero-wrapper {
             display: grid;
             grid-template-columns: 1fr;
@@ -416,7 +443,7 @@
             display: flex;
             align-items: center;
             padding: 48px 20px;
-            min-height: 60vh;
+            min-height: 45vh;
         }
         .hero-section::before {
             content: '';
@@ -469,21 +496,22 @@
             margin-top: 24px;
         }
         .hero-featured a {
-            background: rgba(255, 255, 255, 0.15);
-            border: 1px solid rgba(255, 255, 255, 0.3);
+            background: transparent;
+            border: 1px solid rgba(255, 255, 255, 0.5);
             color: var(--white);
             padding: 8px 16px;
-            border-radius: 20px;
+            border-radius: 4px;
             font-size: 0.8rem;
             font-weight: 500;
             transition: var(--transition-fast);
             white-space: nowrap;
-            backdrop-filter: blur(4px);
         }
         .hero-featured a:hover {
-            background: rgba(255, 255, 255, 0.25);
-            border-color: rgba(255, 255, 255, 0.6);
+            background: rgba(255, 255, 255, 0.15);
+            border-color: var(--white);
         }
+
+        /* ===== BOOKING PANEL (Desktop) ===== */
         .booking-panel-wrapper {
             display: none;
             background: var(--white);
@@ -566,6 +594,8 @@
                 transform: translateX(-6px);
             }
         }
+
+        /* ===== FORM FIELDS ===== */
         .form-group {
             margin-bottom: 14px;
         }
@@ -665,6 +695,8 @@
             text-align: center;
             line-height: 1.5;
         }
+
+        /* ===== BOTTOM SHEET ===== */
         .bottom-sheet-backdrop {
             display: none;
             position: fixed;
@@ -733,18 +765,14 @@
             bottom: 0;
             margin-top: 8px;
         }
+
+        /* ===== SERVICE CARDS ===== */
         .services-grid {
             display: grid;
             grid-template-columns: 1fr;
             gap: 16px;
             max-width: 1100px;
             margin: 0 auto;
-        }
-        @media (min-width: 640px) {
-            .services-grid {
-                grid-template-columns: 1fr 1fr;
-                gap: 20px;
-            }
         }
         .service-card {
             background: var(--gray-bg);
@@ -816,6 +844,8 @@
             font-weight: 600;
             color: var(--gold);
         }
+
+        /* ===== SERVICE DETAIL EXPANSION ===== */
         .service-detail-expansion {
             display: none;
             background: var(--white);
@@ -856,6 +886,8 @@
             flex-wrap: wrap;
             margin-top: 14px;
         }
+
+        /* ===== TIME SLOT PICKER ===== */
         .time-slot-picker {
             display: none;
             background: var(--gray-bg);
@@ -927,6 +959,8 @@
             margin-top: 8px;
             font-style: italic;
         }
+
+        /* ===== REVIEW CARD ===== */
         .review-card-overlay {
             display: none;
             position: fixed;
@@ -989,6 +1023,8 @@
         .review-card .review-actions .btn {
             flex: 1;
         }
+
+        /* ===== CONFIRMATION SCREEN ===== */
         .confirmation-overlay {
             display: none;
             position: fixed;
@@ -1043,6 +1079,8 @@
         .confirmation-card .btn {
             margin: 6px;
         }
+
+        /* ===== WHATSAPP CHOICE MODAL ===== */
         .whatsapp-choice-overlay {
             display: none;
             position: fixed;
@@ -1076,6 +1114,8 @@
             width: 100%;
             margin-bottom: 8px;
         }
+
+        /* ===== ABOUT & TEAM ===== */
         .about-section {
             background: var(--gray-bg);
         }
@@ -1085,11 +1125,6 @@
             gap: 20px;
             max-width: 800px;
             margin: 0 auto;
-        }
-        @media (min-width: 640px) {
-            .team-grid {
-                grid-template-columns: repeat(3, 1fr);
-            }
         }
         .team-card {
             background: var(--white);
@@ -1137,18 +1172,14 @@
             color: var(--gray-muted);
             line-height: 1.5;
         }
+
+        /* ===== GALLERY ===== */
         .gallery-grid {
             display: grid;
             grid-template-columns: repeat(2, 1fr);
             gap: 10px;
             max-width: 900px;
             margin: 0 auto;
-        }
-        @media (min-width: 640px) {
-            .gallery-grid {
-                grid-template-columns: repeat(4, 1fr);
-                gap: 14px;
-            }
         }
         .gallery-item {
             aspect-ratio: 1/1;
@@ -1160,9 +1191,6 @@
             border: 1px solid var(--gray-border);
             transition: var(--transition);
             outline: none;
-            display: flex;
-            align-items: center;
-            justify-content: center;
         }
         .gallery-item img {
             width: 100%;
@@ -1192,6 +1220,8 @@
             letter-spacing: 0.3px;
             z-index: 1;
         }
+
+        /* ===== LIGHTBOX ===== */
         .lightbox-overlay {
             display: none;
             position: fixed;
@@ -1229,9 +1259,6 @@
             border-radius: 4px;
             transition: var(--transition-fast);
             z-index: 1;
-            background: none;
-            border: none;
-            cursor: pointer;
         }
         .lightbox-close:hover {
             background: rgba(255, 255, 255, 0.15);
@@ -1244,9 +1271,9 @@
             font-size: 0.85rem;
             cursor: pointer;
             text-decoration: underline;
-            background: none;
-            border: none;
         }
+
+        /* ===== INSTAGRAM ===== */
         .instagram-section {
             text-align: center;
             padding: 32px 20px;
@@ -1259,6 +1286,8 @@
             font-weight: 700;
             color: var(--gold-dark);
         }
+
+        /* ===== TESTIMONIALS ===== */
         .testimonials-section {
             background: var(--gray-bg);
         }
@@ -1268,11 +1297,6 @@
             gap: 18px;
             max-width: 900px;
             margin: 0 auto;
-        }
-        @media (min-width: 640px) {
-            .testimonials-grid {
-                grid-template-columns: repeat(3, 1fr);
-            }
         }
         .testimonial-card {
             background: var(--white);
@@ -1344,6 +1368,8 @@
             color: var(--gold-dark);
             text-decoration: underline;
         }
+
+        /* ===== FAQ ===== */
         .faq-list {
             max-width: 700px;
             margin: 0 auto;
@@ -1390,17 +1416,14 @@
             margin-left: 8px;
             padding-left: 12px;
         }
+
+        /* ===== CONTACT ===== */
         .contact-grid {
             display: grid;
             grid-template-columns: 1fr;
             gap: 28px;
             max-width: 900px;
             margin: 0 auto;
-        }
-        @media (min-width: 640px) {
-            .contact-grid {
-                grid-template-columns: 1fr 1fr;
-            }
         }
         .contact-info-item {
             display: flex;
@@ -1460,6 +1483,8 @@
             pointer-events: none;
             tab-index: -1;
         }
+
+        /* ===== POLICY MODAL ===== */
         .policy-modal-overlay {
             display: none;
             position: fixed;
@@ -1522,13 +1547,13 @@
             border-radius: 4px;
             cursor: pointer;
             transition: var(--transition-fast);
-            background: none;
-            border: none;
         }
         .policy-modal-close:hover {
             background: var(--gray-bg);
             color: var(--dark);
         }
+
+        /* ===== FOOTER ===== */
         .footer {
             background: var(--dark);
             color: #B0A99F;
@@ -1541,11 +1566,6 @@
             display: grid;
             grid-template-columns: 1fr;
             gap: 28px;
-        }
-        @media (min-width: 640px) {
-            .footer-inner {
-                grid-template-columns: 2fr 1fr 1fr;
-            }
         }
         .footer h4 {
             font-family: var(--font-display);
@@ -1603,6 +1623,8 @@
             display: inline;
             text-decoration: underline;
         }
+
+        /* ===== FLOATING MOBILE BAR ===== */
         .floating-mobile-bar {
             display: none;
             position: fixed;
@@ -1638,14 +1660,8 @@
         .floating-mobile-bar .btn-primary {
             flex: 1;
         }
-        @media (max-width: 1023px) {
-            .floating-mobile-bar {
-                display: flex;
-            }
-            body {
-                padding-bottom: 90px;
-            }
-        }
+
+        /* ===== FAVORITES BAR ===== */
         .favorites-bar {
             display: none;
             background: var(--gold-surface);
@@ -1669,31 +1685,27 @@
         .favorites-bar:hover {
             background: var(--gold-light);
         }
-        .toast-notification {
+
+        /* ===== OFFLINE INDICATOR ===== */
+        .offline-indicator {
+            display: none;
             position: fixed;
-            bottom: 100px;
-            left: 50%;
-            transform: translateX(-50%);
-            z-index: 9999;
-            background: var(--dark);
-            color: var(--white);
-            padding: 10px 20px;
-            border-radius: var(--radius-sm);
-            font-size: 0.85rem;
-            font-weight: 500;
-            box-shadow: var(--shadow-lg);
-            animation: fadeIn 0.3s ease;
+            top: var(--nav-height);
+            left: 0;
+            right: 0;
+            z-index: 998;
+            background: #FFF3CD;
+            color: #856404;
             text-align: center;
-            max-width: 90vw;
+            padding: 8px 16px;
+            font-size: 0.8rem;
+            font-weight: 500;
         }
-        @keyframes fadeIn {
-            from {
-                opacity: 0;
-            }
-            to {
-                opacity: 1;
-            }
+        .offline-indicator.active {
+            display: block;
         }
+
+        /* ===== UTILITY ===== */
         .section {
             padding: clamp(48px, 8vw, 80px) clamp(16px, 5vw, 24px);
         }
@@ -1714,6 +1726,30 @@
         .hidden {
             display: none !important;
         }
+
+        /* ===== RESPONSIVE: TABLET ===== */
+        @media (min-width: 640px) {
+            .services-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 20px;
+            }
+            .team-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+            .gallery-grid {
+                grid-template-columns: repeat(4, 1fr);
+                gap: 14px;
+            }
+            .testimonials-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+            .contact-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            .footer-inner {
+                grid-template-columns: 2fr 1fr 1fr;
+            }
+        }
         @media (min-width: 768px) {
             .nav-links {
                 display: flex;
@@ -1725,24 +1761,6 @@
             .mobile-overlay {
                 display: none !important;
             }
-            .services-grid {
-                grid-template-columns: 1fr 1fr;
-            }
-            .contact-grid {
-                grid-template-columns: 1fr 1fr;
-            }
-            .team-grid {
-                grid-template-columns: repeat(3, 1fr);
-            }
-            .gallery-grid {
-                grid-template-columns: repeat(4, 1fr);
-            }
-            .testimonials-grid {
-                grid-template-columns: repeat(3, 1fr);
-            }
-            .footer-inner {
-                grid-template-columns: 2fr 1fr 1fr;
-            }
             .booking-panel-wrapper {
                 display: none;
             }
@@ -1752,11 +1770,19 @@
             body {
                 padding-bottom: 0;
             }
+            .hero-section {
+                min-height: 55vh;
+            }
         }
+
+        /* ===== RESPONSIVE: DESKTOP ===== */
         @media (min-width: 1024px) {
             .hero-wrapper {
                 grid-template-columns: 1fr var(--panel-width);
                 min-height: 100vh;
+            }
+            .hero-section {
+                min-height: 60vh;
             }
             .booking-panel-wrapper {
                 display: block;
@@ -1775,6 +1801,16 @@
                 margin-right: 32px;
             }
         }
+        @media (max-width: 1023px) {
+            .floating-mobile-bar {
+                display: flex;
+            }
+            body {
+                padding-bottom: 90px;
+            }
+        }
+
+        /* ===== SAFARI/IOS FIXES ===== */
         @supports (-webkit-touch-callout: none) {
             .bottom-sheet {
                 padding-bottom: calc(24px + var(--safe-bottom));
@@ -1783,6 +1819,8 @@
                 padding-bottom: calc(12px + var(--safe-bottom));
             }
         }
+
+        /* ===== REDUCED MOTION ===== */
         @media (prefers-reduced-motion: reduce) {
             *,
             *::before,
@@ -1795,6 +1833,8 @@
                 scroll-behavior: auto;
             }
         }
+
+        /* ===== PRINT ===== */
         @media print {
             .nav,
             .floating-mobile-bar,
@@ -1821,9 +1861,14 @@
     </style>
 </head>
 <body>
+
     <a href="#services" class="skip-link" data-i18n="skip_link">Aller au contenu principal</a>
     <noscript><div class="noscript-banner">Ce site nécessite JavaScript pour fonctionner correctement. Veuillez activer JavaScript dans votre navigateur.</div></noscript>
 
+    <!-- Offline Indicator -->
+    <div class="offline-indicator" id="offlineIndicator" data-i18n="offline_banner">Vous êtes hors ligne. La réservation nécessite une connexion internet.</div>
+
+    <!-- NAVIGATION -->
     <nav class="nav" id="navbar" role="navigation" aria-label="Navigation principale">
         <a href="#hero" class="nav-logo" aria-label="Bella and Co — Accueil">Bella <span>&</span> Co</a>
         <ul class="nav-links" id="navLinks" role="menubar">
@@ -1833,6 +1878,8 @@
             <li role="none"><a href="#testimonials" role="menuitem" data-i18n="nav_testimonials">Avis</a></li>
             <li role="none"><a href="#contact" role="menuitem" data-i18n="nav_contact">Contact</a></li>
         </ul>
+
+        <!-- Desktop Language Toggle -->
         <div class="lang-toggle desktop-lang" id="desktopLangToggle" aria-label="Changer la langue">
             <button data-lang="fr" class="active" aria-pressed="true" aria-label="Français">
                 <svg class="flag-icon" viewBox="0 0 18 14" aria-hidden="true"><rect width="6" height="14" fill="#002395"/><rect x="6" width="6" height="14" fill="#FFFFFF"/><rect x="12" width="6" height="14" fill="#ED2939"/></svg> <span class="lang-text">FR</span>
@@ -1841,6 +1888,8 @@
                 <svg class="flag-icon" viewBox="0 0 18 14" aria-hidden="true"><rect width="18" height="14" fill="#012169"/><path d="M0 0l18 14M18 0L0 14" stroke="#FFFFFF" stroke-width="2.5"/><path d="M0 0l18 14M18 0L0 14" stroke="#C8102E" stroke-width="1.2"/><path d="M9 0v14M0 7h18" stroke="#FFFFFF" stroke-width="3.5"/><path d="M9 0v14M0 7h18" stroke="#C8102E" stroke-width="1.8"/></svg> <span class="lang-text">EN</span>
             </button>
         </div>
+
+        <!-- Mobile Language Toggle (RIGHT side) -->
         <div class="lang-toggle mobile-lang" id="mobileLangToggle" aria-label="Changer la langue">
             <button data-lang="fr" class="active" aria-pressed="true" aria-label="Français">
                 <svg class="flag-icon" viewBox="0 0 18 14" aria-hidden="true"><rect width="6" height="14" fill="#002395"/><rect x="6" width="6" height="14" fill="#FFFFFF"/><rect x="12" width="6" height="14" fill="#ED2939"/></svg>
@@ -1849,9 +1898,11 @@
                 <svg class="flag-icon" viewBox="0 0 18 14" aria-hidden="true"><rect width="18" height="14" fill="#012169"/><path d="M0 0l18 14M18 0L0 14" stroke="#FFFFFF" stroke-width="2.5"/><path d="M0 0l18 14M18 0L0 14" stroke="#C8102E" stroke-width="1.2"/><path d="M9 0v14M0 7h18" stroke="#FFFFFF" stroke-width="3.5"/><path d="M9 0v14M0 7h18" stroke="#C8102E" stroke-width="1.8"/></svg>
             </button>
         </div>
+
         <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
     </nav>
 
+    <!-- Mobile Menu -->
     <div class="mobile-overlay" id="mobileOverlay"></div>
     <div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true" aria-label="Menu mobile">
         <a href="#services" data-i18n="nav_services">Services</a>
@@ -1861,6 +1912,7 @@
         <a href="#contact" data-i18n="nav_contact">Contact</a>
     </div>
 
+    <!-- HERO + BOOKING PANEL -->
     <div class="hero-wrapper" id="hero">
         <section class="hero-section" aria-label="Accueil">
             <div class="hero-content">
@@ -1880,6 +1932,7 @@
             </div>
         </section>
 
+        <!-- Desktop Booking Panel -->
         <aside class="booking-panel-wrapper" id="bookingPanelWrapper" aria-label="Panneau de réservation">
             <div class="booking-panel" id="bookingPanel">
                 <div class="booking-header">
@@ -1907,6 +1960,7 @@
         </aside>
     </div>
 
+    <!-- SERVICES -->
     <section class="section" id="services" aria-labelledby="servicesTitle">
         <div class="section-inner">
             <h2 class="section-title" id="servicesTitle" data-i18n="services_title">Services & Tarifs</h2>
@@ -1930,6 +1984,7 @@
         </div>
     </section>
 
+    <!-- ABOUT -->
     <section class="section about-section" id="about" aria-labelledby="aboutTitle">
         <div class="section-inner">
             <h2 class="section-title" id="aboutTitle" data-i18n="about_title">Notre Équipe</h2>
@@ -1940,6 +1995,7 @@
         </div>
     </section>
 
+    <!-- GALLERY -->
     <section class="section" id="gallery" aria-labelledby="galleryTitle">
         <div class="section-inner">
             <h2 class="section-title" id="galleryTitle" data-i18n="gallery_title">Galerie & Portfolio</h2>
@@ -1950,6 +2006,7 @@
         </div>
     </section>
 
+    <!-- LIGHTBOX -->
     <div class="lightbox-overlay" id="lightbox" role="dialog" aria-modal="true" aria-label="Visionneuse d'image">
         <div class="lightbox-content">
             <button class="lightbox-close" id="lightboxClose" aria-label="Fermer">&times;</button>
@@ -1958,6 +2015,7 @@
         </div>
     </div>
 
+    <!-- INSTAGRAM -->
     <section class="section" aria-labelledby="instagramTitle">
         <div class="section-inner">
             <div class="instagram-section" id="instagramSection">
@@ -1969,6 +2027,7 @@
         </div>
     </section>
 
+    <!-- TESTIMONIALS -->
     <section class="section testimonials-section" id="testimonials" aria-labelledby="testimonialsTitle">
         <div class="section-inner">
             <h2 class="section-title" id="testimonialsTitle" data-i18n="testimonials_title">Ce que disent nos clientes</h2>
@@ -1979,6 +2038,7 @@
         </div>
     </section>
 
+    <!-- CONTACT -->
     <section class="section" id="contact" aria-labelledby="contactTitle">
         <div class="section-inner">
             <h2 class="section-title" id="contactTitle" data-i18n="contact_title">Contact & Infos</h2>
@@ -2002,13 +2062,11 @@
                 </form>
             </div>
             <div class="map-placeholder" data-i18n="map_placeholder">📍 Carte à intégrer — Rue des Jardins, Cocody, Abidjan<br><a href="https://maps.google.com/?q=Rue+des+Jardins+Cocody+Abidjan" target="_blank" rel="noopener noreferrer" style="color:var(--gold-dark);font-weight:600;" data-i18n="map_link">Ouvrir dans Google Maps →</a></div>
-            <div style="margin-top:48px;">
-                <h3 style="font-family:var(--font-display);font-size:1.2rem;text-align:center;color:var(--dark);margin-bottom:20px;" data-i18n="faq_title">Questions Fréquentes</h3>
-                <div class="faq-list" id="faqList" role="list" aria-label="Questions fréquentes"></div>
-            </div>
+            <div style="margin-top:48px;"><h3 style="font-family:var(--font-display);font-size:1.2rem;text-align:center;color:var(--dark);margin-bottom:20px;" data-i18n="faq_title">Questions Fréquentes</h3><div class="faq-list" id="faqList" role="list" aria-label="Questions fréquentes"></div></div>
         </div>
     </section>
 
+    <!-- FOOTER -->
     <footer class="footer" role="contentinfo">
         <div class="footer-inner">
             <div><h4>Bella & Co</h4><p data-i18n="footer_tagline">Bellement toi. Simplement !</p><div class="social-icons"><a href="https://instagram.com/bellaandco.civ" target="_blank" rel="noopener noreferrer" aria-label="Instagram">📸</a><a href="https://tiktok.com/@bellaandco.civ" target="_blank" rel="noopener noreferrer" aria-label="TikTok">🎵</a><a href="https://facebook.com/bellaandco.civ" target="_blank" rel="noopener noreferrer" aria-label="Facebook">📘</a></div></div>
@@ -2018,6 +2076,7 @@
         <div class="footer-bottom"><p>&copy; 2026 Bella & Co. <span data-i18n="footer_rights">Tous droits réservés.</span></p><p class="privacy-note" data-i18n="privacy_note">Vos données sont utilisées uniquement pour gérer votre réservation. Elles ne sont jamais revendues. <a href="#" class="footer-policy-link" data-section="annulation">En savoir plus</a></p></div>
     </footer>
 
+    <!-- BOTTOM SHEET -->
     <div class="bottom-sheet-backdrop" id="bottomSheetBackdrop"></div>
     <div class="bottom-sheet" id="bottomSheet" role="dialog" aria-modal="true" aria-label="Formulaire de réservation">
         <div class="drag-handle" aria-hidden="true"></div>
@@ -2034,30 +2093,39 @@
         <p class="booking-note"><span data-i18n="booking_policy_prefix">En réservant, vous acceptez nos</span> <a id="openPolicyModalInlineMobile" data-i18n="booking_policy_link">conditions d'annulation</a>.</p>
     </div>
 
+    <!-- FLOATING MOBILE BAR -->
     <div class="floating-mobile-bar" id="floatingMobileBar">
         <button class="btn-back-top" id="btnBackToTop" aria-label="Retour en haut" title="Retour en haut">↑</button>
         <button class="btn btn-primary" id="floatingCtaBtn" aria-label="Réserver via WhatsApp"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347"/></svg> <span data-i18n="mobile_cta">Réserver maintenant</span></button>
     </div>
 
+    <!-- REVIEW CARD -->
     <div class="review-card-overlay" id="reviewCardOverlay" role="dialog" aria-modal="true" aria-label="Récapitulatif de réservation">
         <div class="review-card" id="reviewCard"><h3 data-i18n="review_title">Récapitulatif</h3><div id="reviewContent"></div><div class="review-actions"><button class="btn btn-secondary" id="reviewModifyBtn" data-i18n="review_modify">Modifier</button><button class="btn btn-primary" id="reviewConfirmBtn" data-i18n="review_confirm">Confirmer & Envoyer 💬</button></div></div>
     </div>
 
+    <!-- CONFIRMATION -->
     <div class="confirmation-overlay" id="confirmationOverlay" role="dialog" aria-modal="true" aria-label="Confirmation de réservation">
         <div class="confirmation-card" id="confirmationCard"><div class="check-icon">✓</div><h3 data-i18n="confirmation_title">Réservation envoyée !</h3><div class="confirmation-details" id="confirmationDetails"></div><p style="font-size:0.85rem;color:var(--gray-muted);margin-bottom:12px;" data-i18n="confirmation_note">⏱️ Nous confirmons sous 15 min par WhatsApp.</p><p style="font-size:0.8rem;color:var(--gray-muted);margin-bottom:14px;" data-i18n="confirmation_urgent">📞 Urgent ? Appelez le +225 05 55 59 48 59</p><button class="btn btn-secondary btn-sm" id="confirmationCloseBtn" data-i18n="confirmation_close">Retour à l'accueil</button></div>
     </div>
 
+    <!-- WHATSAPP CHOICE MODAL -->
     <div class="whatsapp-choice-overlay" id="whatsappChoiceOverlay" role="dialog" aria-modal="true" aria-label="Choix d'envoi WhatsApp">
         <div class="whatsapp-choice-card"><h3 data-i18n="whatsapp_choice_title">Comment souhaitez-vous envoyer votre réservation ?</h3><button class="btn btn-primary" id="whatsappWebBtn" data-i18n="whatsapp_choice_web">💬 Ouvrir WhatsApp Web</button><button class="btn btn-secondary" id="whatsappCopyBtn" data-i18n="whatsapp_choice_copy">📋 Copier le message</button><button class="btn btn-secondary" id="whatsappCancelBtn" style="margin-top:4px;" data-i18n="whatsapp_choice_cancel">Annuler</button></div>
     </div>
 
+    <!-- POLICY MODAL -->
     <div class="policy-modal-overlay" id="policyModalOverlay" role="dialog" aria-modal="true" aria-label="Politiques du salon">
         <div class="policy-modal" id="policyModal"><button class="policy-modal-close" id="policyModalClose" aria-label="Fermer">&times;</button><h3 data-i18n="policy_title">Conditions d'annulation & Remboursement</h3><div class="policy-section" id="policySectionAnnulation"><h4 data-i18n="policy_annulation_title">Annulation</h4><ul><li data-i18n="policy_annulation_1">Gratuite jusqu'à 4h avant le rendez-vous.</li><li data-i18n="policy_annulation_2">Toute annulation tardive (moins de 4h) entraîne des frais de 50% du service.</li></ul></div><div class="policy-section" id="policySectionNoshow"><h4 data-i18n="policy_noshow_title">Non-présentation</h4><ul><li data-i18n="policy_noshow_1">Non-présentation sans annulation = 100% du service facturé.</li><li data-i18n="policy_noshow_2">Les retards de plus de 15 minutes peuvent entraîner une réduction du temps de service.</li></ul></div><div class="policy-section" id="policySectionRemboursement"><h4 data-i18n="policy_remboursement_title">Remboursements</h4><ul><li data-i18n="policy_remboursement_1">Aucun remboursement pour un service déjà réalisé.</li><li data-i18n="policy_remboursement_2">En cas d'insatisfaction, merci de nous contacter dans les 24h.</li></ul></div></div>
     </div>
 
     <script>
         (function() {
+            /* ================================================================
+               CONFIG — EDIT HERE TO CUSTOMIZE
+               ================================================================ */
             const CONFIG = {
+                cacheVersion: 'v1', // Increment to bust cache after updates
                 salon: {
                     name: 'Bella & Co',
                     tagline: { fr: 'Bellement toi. Simplement !', en: 'Beautifully you. Simply!' },
@@ -2095,55 +2163,69 @@
                     ],
                 }
             };
-            const SERVICES = [{ id: 'coupe-femme', name: { fr: 'Coupe Femme', en: "Women's Cut" },
-                category: 'coiffure', price: 5000, duration: 45, stylists: ['amina'],
-                description: { fr: 'Coupe personnalisée adaptée à votre morphologie. Shampooing et soin léger inclus. Pour cheveux courts à mi-longs.',
-                    en: 'Customized cut adapted to your face shape. Shampoo and light treatment included. For short to medium-length hair.' },
-                products: ['Kérastase', "L'Oréal Pro"], suitableFor: { fr: ['Tous types de cheveux', 'Femmes'],
-                    en: ['All hair types', 'Women'] }, icon: '💇‍♀️', galleryIndex: 0 }, { id: 'brushing',
-                name: { fr: 'Brushing', en: 'Blow Dry' }, category: 'coiffure', price: 3000, duration: 30,
-                stylists: ['amina'], description: { fr: 'Mise en forme au sèche-cheveux pour un résultat lisse et brillant. Idéal pour une sortie ou un événement.',
-                    en: 'Blow-dry styling for a smooth, shiny result. Perfect for an outing or event.' },
-                products: ['Kérastase'], suitableFor: { fr: ['Tous types de cheveux'], en: ['All hair types'] },
-                icon: '💇‍♀️', galleryIndex: 1 }, { id: 'coloration', name: { fr: 'Coloration', en: 'Color' },
-                category: 'coiffure', price: 15000, duration: 90, stylists: ['amina'], description: { fr: 'Coloration complète avec produits professionnels. Patch test recommandé 48h avant. Couvrance parfaite des cheveux blancs.',
-                    en: 'Full color with professional products. Patch test recommended 48h before. Perfect gray coverage.' },
-                products: ['L\'Oréal Pro', 'Wella'], suitableFor: { fr: ['Cheveux blancs', 'Tous types'],
-                    en: ['Gray hair', 'All types'] }, icon: '💇‍♀️', galleryIndex: 4 }, { id: 'manucure',
-                name: { fr: 'Manucure', en: 'Manicure' }, category: 'onglerie', price: 4000, duration: 40,
-                stylists: ['kady'], description: { fr: 'Soin complet des ongles : limage, cuticules, massage et vernis au choix. Classique ou semi-permanent.',
-                    en: 'Complete nail care: filing, cuticles, massage, and polish of your choice. Classic or semi-permanent.' },
-                products: ['OPI', 'Essie'], suitableFor: { fr: ['Tous'], en: ['Everyone'] }, icon: '💅',
-                galleryIndex: 5 }, { id: 'pedicure', name: { fr: 'Pédicure', en: 'Pedicure' },
-                category: 'onglerie', price: 5000, duration: 50, stylists: ['kady'], description: { fr: 'Soin complet des pieds : gommage, limage, cuticules, massage relaxant et vernis.',
-                    en: 'Complete foot care: scrub, filing, cuticles, relaxing massage, and polish.' },
-                products: ['OPI', 'CND'], suitableFor: { fr: ['Tous'], en: ['Everyone'] }, icon: '💅',
-                galleryIndex: 7 }, { id: 'nail-art', name: { fr: 'Nail Art', en: 'Nail Art' },
-                category: 'onglerie', price: 7000, duration: 60, stylists: ['kady'], description: { fr: 'Décoration personnalisée sur gel ou vernis. Dessins, strass, french revisité. Durée selon complexité.',
-                    en: 'Custom decoration on gel or polish. Designs, rhinestones, revisited French tips. Duration depends on complexity.' },
-                products: ['OPI', 'Gelish'], suitableFor: { fr: ['Tous'], en: ['Everyone'] }, icon: '💅',
-                galleryIndex: 2 }, { id: 'soin-hydratant', name: { fr: 'Soin Hydratant',
-                en: 'Hydrating Facial' }, category: 'soins', price: 8000, duration: 50, stylists: ['fatou'],
-                description: { fr: 'Nettoyage profond, gommage doux, masque hydratant et massage du visage. Éclat immédiat garanti.',
-                    en: 'Deep cleansing, gentle exfoliation, hydrating mask, and facial massage. Instant glow guaranteed.' },
-                products: ['Clarins', 'Avène'], suitableFor: { fr: ['Tous types de peau', 'Peaux sensibles'],
-                    en: ['All skin types', 'Sensitive skin'] }, icon: '✨', galleryIndex: 3 }, { id: 'pack-beaute',
-                name: { fr: 'Pack Beauté Complet', en: 'Beauty Package' }, category: 'forfaits', price: 25000,
-                duration: 150, stylists: ['amina', 'kady', 'fatou'], description: { fr: 'Coupe + Brushing + Manucure + Soin Visage. Le forfait complet pour une mise en beauté totale. Économisez 5 000 F !',
-                    en: 'Cut + Blow Dry + Manicure + Facial. The complete package for total beauty. Save 5,000 F!' },
-                products: ['Kérastase', 'OPI', 'Clarins'], suitableFor: { fr: ['Tous'], en: ['Everyone'] },
-                icon: '🎁', galleryIndex: 6 }];
-            const STYLISTS = [{ id: 'amina', name: 'Amina', category: 'coiffure', role: { fr: 'Spécialiste Coiffure',
-                    en: 'Hair Specialist' }, bio: { fr: '8 ans d\'expérience. Experte en coupes modernes, coloration et coiffures de mariage.',
-                    en: '8 years of experience. Expert in modern cuts, coloring, and bridal hairstyles.' },
-                initial: 'A' }, { id: 'kady', name: 'Kady', category: 'onglerie', role: { fr: 'Experte Onglerie',
-                    en: 'Nail Expert' }, bio: { fr: 'Passionnée de nail art, manucure russe et designs personnalisés.',
-                    en: 'Passionate about nail art, Russian manicure, and custom designs.' }, initial: 'K' }, { id: 'fatou',
-                name: 'Fatou', category: 'soins', role: { fr: 'Soins Visage', en: 'Skincare Specialist' }, bio: { fr: 'Diplômée en esthétique. Spécialiste des soins hydratants et anti-âge.',
-                    en: 'Certified aesthetician. Specialist in hydrating and anti-aging treatments.' }, initial: 'F' }];
+
+            /* ================================================================
+               DATA — SERVICES & STYLISTS
+               ================================================================ */
+            const SERVICES = [
+                { id: 'coupe-femme', name: { fr: 'Coupe Femme', en: "Women's Cut" }, category: 'coiffure',
+                    price: 5000, duration: 45, stylists: ['amina'], description: { fr: 'Coupe personnalisée adaptée à votre morphologie. Shampooing et soin léger inclus. Pour cheveux courts à mi-longs.',
+                        en: 'Customized cut adapted to your face shape. Shampoo and light treatment included. For short to medium-length hair.' },
+                    products: ['Kérastase', "L'Oréal Pro"], suitableFor: { fr: ['Tous types de cheveux', 'Femmes'],
+                        en: ['All hair types', 'Women'] }, icon: '💇‍♀️', galleryIndex: 0 }, { id: 'brushing',
+                    name: { fr: 'Brushing', en: 'Blow Dry' }, category: 'coiffure', price: 3000, duration: 30,
+                    stylists: ['amina'], description: { fr: 'Mise en forme au sèche-cheveux pour un résultat lisse et brillant. Idéal pour une sortie ou un événement.',
+                        en: 'Blow-dry styling for a smooth, shiny result. Perfect for an outing or event.' },
+                    products: ['Kérastase'], suitableFor: { fr: ['Tous types de cheveux'], en: ['All hair types'] },
+                    icon: '💇‍♀️', galleryIndex: 1 }, { id: 'coloration', name: { fr: 'Coloration', en: 'Color' },
+                    category: 'coiffure', price: 15000, duration: 90, stylists: ['amina'], description: { fr: 'Coloration complète avec produits professionnels. Patch test recommandé 48h avant. Couvrance parfaite des cheveux blancs.',
+                        en: 'Full color with professional products. Patch test recommended 48h before. Perfect gray coverage.' },
+                    products: ['L\'Oréal Pro', 'Wella'], suitableFor: { fr: ['Cheveux blancs', 'Tous types'],
+                        en: ['Gray hair', 'All types'] }, icon: '💇‍♀️', galleryIndex: 4 }, { id: 'manucure',
+                    name: { fr: 'Manucure', en: 'Manicure' }, category: 'onglerie', price: 4000, duration: 40,
+                    stylists: ['kady'], description: { fr: 'Soin complet des ongles : limage, cuticules, massage et vernis au choix. Classique ou semi-permanent.',
+                        en: 'Complete nail care: filing, cuticles, massage, and polish of your choice. Classic or semi-permanent.' },
+                    products: ['OPI', 'Essie'], suitableFor: { fr: ['Tous'], en: ['Everyone'] }, icon: '💅',
+                    galleryIndex: 5 }, { id: 'pedicure', name: { fr: 'Pédicure', en: 'Pedicure' },
+                    category: 'onglerie', price: 5000, duration: 50, stylists: ['kady'], description: { fr: 'Soin complet des pieds : gommage, limage, cuticules, massage relaxant et vernis.',
+                        en: 'Complete foot care: scrub, filing, cuticles, relaxing massage, and polish.' },
+                    products: ['OPI', 'CND'], suitableFor: { fr: ['Tous'], en: ['Everyone'] }, icon: '💅',
+                    galleryIndex: 7 }, { id: 'nail-art', name: { fr: 'Nail Art', en: 'Nail Art' },
+                    category: 'onglerie', price: 7000, duration: 60, stylists: ['kady'], description: { fr: 'Décoration personnalisée sur gel ou vernis. Dessins, strass, french revisité. Durée selon complexité.',
+                        en: 'Custom decoration on gel or polish. Designs, rhinestones, revisited French tips. Duration depends on complexity.' },
+                    products: ['OPI', 'Gelish'], suitableFor: { fr: ['Tous'], en: ['Everyone'] }, icon: '💅',
+                    galleryIndex: 2 }, { id: 'soin-hydratant', name: { fr: 'Soin Hydratant',
+                    en: 'Hydrating Facial' }, category: 'soins', price: 8000, duration: 50, stylists: ['fatou'],
+                    description: { fr: 'Nettoyage profond, gommage doux, masque hydratant et massage du visage. Éclat immédiat garanti.',
+                        en: 'Deep cleansing, gentle exfoliation, hydrating mask, and facial massage. Instant glow guaranteed.' },
+                    products: ['Clarins', 'Avène'], suitableFor: { fr: ['Tous types de peau', 'Peaux sensibles'],
+                        en: ['All skin types', 'Sensitive skin'] }, icon: '✨', galleryIndex: 3 }, { id: 'pack-beaute',
+                    name: { fr: 'Pack Beauté Complet', en: 'Beauty Package' }, category: 'forfaits', price: 25000,
+                    duration: 150, stylists: ['amina', 'kady', 'fatou'], description: { fr: 'Coupe + Brushing + Manucure + Soin Visage. Le forfait complet pour une mise en beauté totale. Économisez 5 000 F !',
+                        en: 'Cut + Blow Dry + Manicure + Facial. The complete package for total beauty. Save 5,000 F!' },
+                    products: ['Kérastase', 'OPI', 'Clarins'], suitableFor: { fr: ['Tous'], en: ['Everyone'] },
+                    icon: '🎁', galleryIndex: 6 }
+            ];
+            const STYLISTS = [
+                { id: 'amina', name: 'Amina', category: 'coiffure', role: { fr: 'Spécialiste Coiffure',
+                        en: 'Hair Specialist' }, bio: { fr: '8 ans d\'expérience. Experte en coupes modernes, coloration et coiffures de mariage.',
+                        en: '8 years of experience. Expert in modern cuts, coloring, and bridal hairstyles.' },
+                    initial: 'A' }, { id: 'kady', name: 'Kady', category: 'onglerie', role: { fr: 'Experte Onglerie',
+                        en: 'Nail Expert' }, bio: { fr: 'Passionnée de nail art, manucure russe et designs personnalisés.',
+                        en: 'Passionate about nail art, Russian manicure, and custom designs.' }, initial: 'K' },
+                { id: 'fatou', name: 'Fatou', category: 'soins', role: { fr: 'Soins Visage',
+                        en: 'Skincare Specialist' }, bio: { fr: 'Diplômée en esthétique. Spécialiste des soins hydratants et anti-âge.',
+                        en: 'Certified aesthetician. Specialist in hydrating and anti-aging treatments.' },
+                    initial: 'F' }
+            ];
+
+            /* ================================================================
+               TRANSLATIONS
+               ================================================================ */
             const TRANSLATIONS = {
                 fr: {
                     skip_link: 'Aller au contenu principal',
+                    offline_banner: 'Vous êtes hors ligne. La réservation nécessite une connexion internet.',
                     nav_services: 'Services',
                     nav_about: 'À Propos',
                     nav_gallery: 'Galerie',
@@ -2262,6 +2344,8 @@
                     toast_error: 'Une erreur est survenue. Veuillez réessayer.',
                     toast_contact_success: 'Message envoyé ! Nous répondons sous 2h.',
                     toast_contact_limit: 'Trop de messages. Veuillez réessayer plus tard.',
+                    toast_offline: 'Vous êtes hors ligne. La réservation nécessite une connexion.',
+                    toast_popup_blocked: 'Popup bloqué. Veuillez autoriser les popups ou copier le message.',
                     booking_service_label: 'Service',
                     booking_date_label: 'Date',
                     booking_time_label: 'Heure',
@@ -2272,6 +2356,7 @@
                 },
                 en: {
                     skip_link: 'Skip to main content',
+                    offline_banner: 'You are offline. Booking requires an internet connection.',
                     nav_services: 'Services',
                     nav_about: 'About',
                     nav_gallery: 'Gallery',
@@ -2390,6 +2475,8 @@
                     toast_error: 'An error occurred. Please try again.',
                     toast_contact_success: 'Message sent! We\'ll respond within 2 hours.',
                     toast_contact_limit: 'Too many messages. Please try again later.',
+                    toast_offline: 'You are offline. Booking requires an internet connection.',
+                    toast_popup_blocked: 'Popup blocked. Please allow popups or copy the message.',
                     booking_service_label: 'Service',
                     booking_date_label: 'Date',
                     booking_time_label: 'Time',
@@ -2399,6 +2486,10 @@
                     booking_duration_label: 'Duration',
                 }
             };
+
+            /* ================================================================
+               APP STATE
+               ================================================================ */
             const appState = {
                 language: 'fr',
                 booking: { service: null, date: null, timeSlot: null, stylist: null, customerName: '',
@@ -2408,14 +2499,19 @@
                 contactSubmissionReset: null,
                 ui: { bottomSheetOpen: false, serviceDetailOpen: null, timeSlotPickerOpen: false,
                     reviewCardOpen: false, confirmationOpen: false, desktopWhatsAppModalOpen: false,
-                    policyModalOpen: false, policyModalSection: 'annulation', lightboxOpen: false,
-                    lightboxIndex: 0, mobileMenuOpen: false, panelCollapsed: false }
+                    policyModalOpen: false, lightboxOpen: false, lightboxIndex: 0, mobileMenuOpen: false,
+                    panelCollapsed: false }
             };
 
-            function safeStorage(action, key, value) { try { if (action === 'get') return localStorage.getItem(
-                        key); if (action === 'set') localStorage.setItem(key, value); if (action ===
-                    'remove') localStorage.removeItem(key); return null; } catch (e) { console.warn(
-                    'localStorage unavailable:', e); return null; } }
+            /* ================================================================
+               UTILITIES
+               ================================================================ */
+            function safeStorage(action, key, value) {
+                try { if (action === 'get') return localStorage.getItem(key); if (action === 'set') localStorage
+                        .setItem(key, value); if (action === 'remove') localStorage.removeItem(
+                    key); } catch (e) {}
+                return null;
+            }
 
             function debounce(fn, delay = 300) { let timer; return (...args) => { clearTimeout(timer);
                     timer = setTimeout(() => fn(...args), delay); }; }
@@ -2424,76 +2520,98 @@
                 div.textContent = str; return div.innerHTML; }
 
             function t(key, replacements = {}) { const lang = appState.language; let str = (TRANSLATIONS[lang] &&
-                    TRANSLATIONS[lang][key]) ? TRANSLATIONS[lang][key] : key;
+                    TRANSLATIONS[lang][key]) || key;
                 Object.entries(replacements).forEach(([k, v]) => { str = str.replace(`{${k}}`, v); }); return str; }
 
-            function formatDate(dateStr) { if (!dateStr) return ''; const date = new Date(dateStr + 'T00:00:00');
-                const options = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' }; const locale =
-                    appState.language === 'fr' ? 'fr-FR' : 'en-US'; return date.toLocaleDateString(locale,
-                    options); }
+            function formatDate(dateStr) { if (!dateStr) return ''; const d = new Date(dateStr + 'T00:00:00'); const
+                    opts = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' }; return d
+                    .toLocaleDateString(appState.language === 'fr' ? 'fr-FR' : 'en-US', opts); }
 
             function formatTime(timeStr) { if (!timeStr) return ''; const [h, m] = timeStr.split(':').map(
-                Number); if (appState.language === 'en') { const ampm = h >= 12 ? 'PM' : 'AM'; const h12 = h %
-                    12 || 12; return `${h12}:${String(m).padStart(2, '0')} ${ampm}`; } return `${String(h).padStart(2, '0')}:${String(m).padStart(2, '0')}`; }
+            Number); if (appState.language === 'en') { const a = h >= 12 ? 'PM' : 'AM'; const h12 = h % 12 ||
+                    12; return `${h12}:${String(m).padStart(2, '0')} ${a}`; } return `${String(h).padStart(2, '0')}:${String(m).padStart(2, '0')}`; }
 
             function isMobileView() { return window.innerWidth < 1024; }
 
             function isDesktopDevice() { return window.innerWidth >= 1024 && !/Android|iPhone|iPad|iPod|webOS/i
                     .test(navigator.userAgent); }
 
-            function generateTimeSlots(service, dateStr) { if (!service || !dateStr) return []; const slots = [];
-                const [openH, openM] = CONFIG.salon.openingTime.split(':').map(Number); const [closeH, closeM] =
-                    CONFIG.salon.closingTime.split(':').map(Number); const openingMinutes = openH * 60 + openM;
-                const closingMinutes = closeH * 60 + closeM; const totalDuration = service.duration + CONFIG.salon
-                    .bufferBetweenSlots; const lastStart = closingMinutes - totalDuration; const now = new Date();
-                const todayStr = now.toISOString().split('T')[0]; const isToday = dateStr === todayStr; const
-                    currentMinutes = now.getHours() * 60 + now.getMinutes(); for (let minutes = openingMinutes;
-                    minutes <= lastStart; minutes += CONFIG.salon.slotInterval) { const h = Math.floor(minutes /
-                        60); const m = minutes % 60; const timeStr =
-                        `${String(h).padStart(2, '0')}:${String(m).padStart(2, '0')}`; const isPast =
-                        isToday && minutes <= currentMinutes + 30;
-                    slots.push({ time: timeStr, available: !isPast, past: isPast, blocked: false }); } return slots; }
+            function isOnline() { return navigator.onLine; }
+
+            function generateTimeSlots(service, dateStr) {
+                try {
+                    if (!service || !dateStr) return [];
+                    const slots = [];
+                    const [openH, openM] = CONFIG.salon.openingTime.split(':').map(Number);
+                    const [closeH, closeM] = CONFIG.salon.closingTime.split(':').map(Number);
+                    const openingMinutes = openH * 60 + openM;
+                    const closingMinutes = closeH * 60 + closeM;
+                    const totalDuration = service.duration + CONFIG.salon.bufferBetweenSlots;
+                    const lastStart = closingMinutes - totalDuration;
+                    const now = new Date();
+                    const todayStr = now.toISOString().split('T')[0];
+                    const isToday = dateStr === todayStr;
+                    const currentMinutes = now.getHours() * 60 + now.getMinutes();
+                    for (let minutes = openingMinutes; minutes <= lastStart; minutes += CONFIG.salon
+                        .slotInterval) {
+                        const h = Math.floor(minutes / 60);
+                        const m = minutes % 60;
+                        const timeStr = `${String(h).padStart(2, '0')}:${String(m).padStart(2, '0')}`;
+                        const isPast = isToday && minutes <= currentMinutes + 30;
+                        slots.push({ time: timeStr, available: !isPast, past: isPast, blocked: false });
+                    }
+                    return slots;
+                } catch (e) { console.error('generateTimeSlots error:', e);
+                    showToast(t('toast_error')); return []; }
+            }
 
             function buildWhatsAppMessage() { const b = appState.booking; if (!b.service) return ''; const lang =
-                    appState.language; const greeting = lang === 'fr' ? 'Bonjour Bella & Co !' :
-                    'Hello Bella & Co!'; const lines = [greeting, '', lang === 'fr' ?
-                        '📋 Détails de ma réservation :' : '📋 My booking details:', '', `${t('booking_service_label')} : ${b.service.name[lang]}`,
-                    `${t('booking_price_label')} : ${b.service.price.toLocaleString()} FCFA`,
-                    `${t('booking_duration_label')} : ${b.service.duration} min`,
-                ]; if (b.date) lines.push(`${t('booking_date_label')} : ${formatDate(b.date)}`); if (b
+                    appState.language; const lines = [lang === 'fr' ? 'Bonjour Bella & Co !' : 'Hello Bella & Co!',
+                        '', lang === 'fr' ? '📋 Détails de ma réservation :' : '📋 My booking details:', '',
+                        `${t('booking_service_label')} : ${b.service.name[lang]}`,
+                        `${t('booking_price_label')} : ${b.service.price.toLocaleString()} FCFA`,
+                        `${t('booking_duration_label')} : ${b.service.duration} min`,
+                    ]; if (b.date) lines.push(`${t('booking_date_label')} : ${formatDate(b.date)}`); if (b
                     .timeSlot) lines.push(`${t('booking_time_label')} : ${formatTime(b.timeSlot)}`); if (b
                     .stylist) lines.push(`${t('booking_stylist_label')} : ${b.stylist.name || b.stylist}`); if (
                     b.customerName) lines.push(`${t('booking_name_label')} : ${b.customerName}`);
                 lines.push(''); lines.push(lang === 'fr' ? 'Merci !' : 'Thank you!'); return lines.join('\n'); }
 
-            function buildWhatsAppUrl(message) { const cleanNumber = CONFIG.salon.phone.replace(/[^0-9+]/g, '');
-                if (!/^\+[0-9]{10,15}$/.test(cleanNumber)) { console.error('Invalid WhatsApp number'); return null; }
-                const cleanMessage = message.substring(0, 4000); return `https://wa.me/${cleanNumber}?text=${encodeURIComponent(cleanMessage)}&app_absent=0`; }
+            function buildWhatsAppUrl(message) { const cleanNumber = CONFIG.salon.phone.replace(/[^0-9+]/g, ''); if (
+                    !/^\+[0-9]{10,15}$/.test(cleanNumber)) return null; return `https://wa.me/${cleanNumber}?text=${encodeURIComponent(message.substring(0, 4000))}&app_absent=0`; }
 
-            function openWhatsApp(message) { const url = buildWhatsAppUrl(message); if (!url) return;
-            window.open(url, '_blank', 'noopener,noreferrer'); }
+            function openWhatsApp(message) {
+                if (!isOnline()) { showToast(t('toast_offline')); return; }
+                const url = buildWhatsAppUrl(message);
+                if (!url) return;
+                const win = window.open(url, '_blank', 'noopener,noreferrer');
+                if (!win || win.closed || typeof win.closed === 'undefined') { showToast(t('toast_popup_blocked')); }
+            }
 
             function showToast(text, duration = 3000) { const existing = document.querySelector(
-                    '.toast-notification'); if (existing) existing.remove(); const toast = document.createElement(
-                    'div');
-                toast.className = 'toast-notification';
-                toast.textContent = text;
-                toast.style.cssText =
-                    'position:fixed;bottom:100px;left:50%;transform:translateX(-50%);z-index:9999;background:var(--dark);color:var(--white);padding:10px 20px;border-radius:var(--radius-sm);font-size:0.85rem;font-weight:500;box-shadow:var(--shadow-lg);animation:fadeIn 0.3s ease;text-align:center;max-width:90vw;';
-                document.body.appendChild(toast); setTimeout(() => { toast.style.opacity = '0';
-                    toast.style.transition = 'opacity 0.3s';
-                    setTimeout(() => toast.remove(), 300); }, duration); }
+                '.toast-notification'); if (existing) existing.remove(); const toast = document.createElement(
+                'div');
+            toast.className = 'toast-notification';
+            toast.textContent = text;
+            toast.style.cssText =
+                'position:fixed;bottom:100px;left:50%;transform:translateX(-50%);z-index:9999;background:var(--dark);color:var(--white);padding:10px 20px;border-radius:var(--radius-sm);font-size:0.85rem;font-weight:500;box-shadow:var(--shadow-lg);animation:fadeIn 0.3s ease;text-align:center;max-width:90vw;';
+            document.body.appendChild(toast); setTimeout(() => { toast.style.opacity = '0';
+                toast.style.transition = 'opacity 0.3s';
+                setTimeout(() => toast.remove(), 300); }, duration); }
 
+            /* ================================================================
+               RENDERING
+               ================================================================ */
             function renderServiceCards() { const grid = document.getElementById('servicesGrid'); if (!grid)
-            return; const lang = appState.language; const favIds = appState.favorites;
-                grid.innerHTML = SERVICES.map(s => { const isFav = favIds.includes(s.id); return `
-                    <div class="service-card" role="button" tabindex="0" aria-label="${s.name[lang]} — ${s.price.toLocaleString()} FCFA" data-service-id="${s.id}" onclick="window._openServiceDetail('${s.id}')" onkeydown="if(event.key==='Enter'||event.key===' ') { event.preventDefault(); window._openServiceDetail('${s.id}'); }">
+            return; const lang = appState.language;
+                grid.innerHTML = SERVICES.map(s => `
+                    <div class="service-card" role="button" tabindex="0" aria-label="${s.name[lang]} — ${s.price.toLocaleString()} FCFA" data-service-id="${s.id}">
                         <div class="card-check" aria-hidden="true">✓</div>
                         <span class="card-icon" aria-hidden="true">${s.icon}</span>
                         <div class="card-name">${sanitize(s.name[lang])}</div>
                         <div class="card-meta">${s.price.toLocaleString()} FCFA • ${s.duration} min</div>
                         <div class="card-action">${t('card_select')}</div>
-                    </div>`; }).join('');
+                    </div>`).join('');
                 updateFavoritesBar(); }
 
             function renderTeamCards() { const grid = document.getElementById('teamGrid'); if (!grid) return; const
@@ -2507,32 +2625,31 @@
                         'Pack Beauté', 'Pédicure'
                     ];
                 grid.innerHTML = CONFIG.unsplash.gallery.map((url, i) => `
-                    <div class="gallery-item" role="button" tabindex="0" aria-label="${labels[i] || 'Avant/Après'}" onclick="window._openLightbox(${i})" onkeydown="if(event.key==='Enter'||event.key===' ') { event.preventDefault(); window._openLightbox(${i}); }">
-                        <img src="${url}" alt="${labels[i] || 'Avant/Après'}" loading="lazy" decoding="async" width="400" height="400">
-                        <span class="gallery-badge">${labels[i] || 'Avant/Après'}</span>
-                    </div>
-                `).join(''); }
+                    <div class="gallery-item" role="button" tabindex="0" aria-label="${labels[i]}" data-gallery-index="${i}">
+                        <img src="${url}" alt="${labels[i]}" loading="lazy" decoding="async" width="400" height="400" crossorigin="anonymous">
+                        <span class="gallery-badge">${labels[i]}</span>
+                    </div>`).join(''); }
 
             function renderTestimonials() { const grid = document.getElementById('testimonialsGrid'); if (!grid)
-            return; const lang = appState.language; const testimonials = [{ stars: 5, quote: lang === 'fr' ?
-                        '"Un accueil chaleureux et un résultat magnifique ! Amina a su exactement ce que je voulais."' :
-                        '"A warm welcome and a gorgeous result! Amina knew exactly what I wanted."',
-                    author: 'Marie K.', service: lang === 'fr' ? 'Coupe & Brushing' : 'Cut & Blow Dry',
-                    initials: 'MK' }, { stars: 5, quote: lang === 'fr' ?
-                        '"Le nail art de Kady est incroyable. Je reçois des compliments partout où je vais !"' :
-                        '"Kady\'s nail art is incredible. I get compliments everywhere I go!"',
-                    author: 'Aïcha D.', service: 'Nail Art', initials: 'AD' }, { stars: 5, quote: lang === 'fr' ?
-                        '"Cadre propre, équipe professionnelle. Je recommande sans hésiter."' :
-                        '"Clean space, professional team. I recommend without hesitation."',
-                    author: 'Sandrine T.', service: lang === 'fr' ? 'Soin Visage' : 'Facial', initials: 'ST' }, ];
-                grid.innerHTML = testimonials.map(t => `
-                    <div class="testimonial-card"><div class="quote-mark" aria-hidden="true">"</div><div class="stars">${'★'.repeat(t.stars)}</div><p class="quote">${sanitize(t.quote)}</p><div class="author-row"><div class="author-avatar" aria-hidden="true">${t.initials}</div><div><div class="author-name">${sanitize(t.author)}</div><div class="service-tag">${sanitize(t.service)}</div></div></div></div>
+            return; const lang = appState.language; const data = [
+                    { q: lang === 'fr' ? '"Un accueil chaleureux et un résultat magnifique !"' :
+                            '"A warm welcome and a gorgeous result!"', a: 'Marie K.', s: lang === 'fr' ?
+                            'Coupe & Brushing' : 'Cut & Blow Dry', i: 'MK' }, { q: lang === 'fr' ?
+                            '"Le nail art de Kady est incroyable !"' :
+                            '"Kady\'s nail art is incredible!"', a: 'Aïcha D.', s: 'Nail Art', i: 'AD' },
+                    { q: lang === 'fr' ? '"Cadre propre, équipe pro. Je recommande !"' :
+                            '"Clean space, professional team. I recommend!"', a: 'Sandrine T.', s: lang === 'fr' ?
+                            'Soin Visage' : 'Facial', i: 'ST' }
+                ];
+                grid.innerHTML = data.map(d => `
+                    <div class="testimonial-card"><div class="quote-mark" aria-hidden="true">"</div><div class="stars">★★★★★</div><p class="quote">${sanitize(d.q)}</p><div class="author-row"><div class="author-avatar">${d.i}</div><div><div class="author-name">${sanitize(d.a)}</div><div class="service-tag">${sanitize(d.s)}</div></div></div></div>
                 `).join(''); }
 
-            function renderFAQ() { const list = document.getElementById('faqList'); if (!list) return; const faqs =
-                    [{ q: t('faq1_q'), a: t('faq1_a') }, { q: t('faq2_q'), a: t('faq2_a') }, { q: t('faq3_q'),
-                        a: t('faq3_a') }, ];
-                list.innerHTML = faqs.map(f => `
+            function renderFAQ() { const list = document.getElementById('faqList'); if (!list) return;
+                list.innerHTML = [
+                    { q: t('faq1_q'), a: t('faq1_a') }, { q: t('faq2_q'), a: t('faq2_a') }, { q: t('faq3_q'),
+                        a: t('faq3_a') }
+                ].map(f => `
                     <div class="faq-item"><div class="faq-question"><span>${sanitize(f.q)}</span><span class="chevron">▾</span></div><div class="faq-answer">${sanitize(f.a)}</div></div>
                 `).join('');
                 list.querySelectorAll('.faq-item').forEach(item => { item.querySelector('.faq-question')
@@ -2542,22 +2659,23 @@
                                 'open')); if (!wasOpen) item.classList.add('open'); }); }); }
 
             function updateFavoritesBar() { const bar = document.getElementById('favoritesBar'); const countEl =
-                    document.getElementById('favoritesCount'); if (!bar || !countEl) return; const count = appState
-                    .favorites.length;
-                countEl.textContent = count; if (count > 0) { bar.classList.add('active'); } else { bar.classList
-                        .remove('active'); } }
+                    document.getElementById('favoritesCount'); if (!bar || !countEl) return;
+                countEl.textContent = appState.favorites.length;
+                bar.classList.toggle('active', appState.favorites.length > 0); }
 
+            /* ================================================================
+               LANGUAGE
+               ================================================================ */
             function setLanguage(lang) {
                 appState.language = lang;
                 safeStorage('set', 'bella_lang', lang);
                 document.documentElement.lang = lang;
                 document.querySelectorAll('[data-i18n]').forEach(el => { const key = el.getAttribute('data-i18n');
-                    const translated = t(key); if (translated && translated !== key) { if (translated.includes(
-                            '<strong>') || translated.includes('<br>')) { el.innerHTML = translated; } else { el
-                            .textContent = translated; } } });
+                    const tr = t(key); if (tr && tr !== key) { if (tr.includes('<strong>') || tr.includes(
+                            '<br>')) el.innerHTML = tr; else el.textContent = tr; } });
                 document.querySelectorAll('[data-i18n-placeholder]').forEach(el => { const key = el.getAttribute(
-                        'data-i18n-placeholder'); const translated = t(key); if (translated && translated !==
-                    key) { el.placeholder = translated; } });
+                        'data-i18n-placeholder'); const tr = t(key); if (tr && tr !== key) el
+                .placeholder = tr; });
                 document.querySelectorAll('.lang-toggle button').forEach(btn => { const isActive = btn.getAttribute(
                         'data-lang') === lang;
                     btn.classList.toggle('active', isActive);
@@ -2565,44 +2683,54 @@
                 renderServiceCards();
                 renderTeamCards();
                 renderTestimonials();
-                renderFAQ();
-                if (appState.booking.service && appState.ui.serviceDetailOpen) { openServiceDetail(appState.booking
-                        .service.id); }
+                renderFAQ(); if (appState.booking.service && appState.ui.serviceDetailOpen) openServiceDetail(appState
+                    .booking.service.id);
             }
 
-            function openServiceDetail(serviceId) { const service = SERVICES.find(s => s.id === serviceId); if (!
-                    service) return;
-                appState.booking.service = service;
-                appState.ui.serviceDetailOpen = serviceId;
-                appState.booking.step = 'detail'; const lang = appState.language; const expansion = document
-                    .getElementById('serviceDetailExpansion'); if (!expansion) return;
-                document.querySelectorAll('.service-card').forEach(c => c.classList.remove('selected')); const card =
-                    document.querySelector(`[data-service-id="${serviceId}"]`); if (card) { card.classList.add(
-                        'selected');
-                    card.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); } const stylistNames = service
-                    .stylists.map(sid => { const st = STYLISTS.find(s => s.id === sid); return st ? st.name :
-                        sid; }).join(', ');
-                expansion.innerHTML = `
-                    <h4 style="font-family:var(--font-display);font-size:1.1rem;color:var(--dark);margin-bottom:8px;">${sanitize(service.name[lang])}</h4>
-                    <p class="detail-desc">${sanitize(service.description[lang])}</p>
-                    <p class="detail-meta"><strong>${t('detail_products')} :</strong> ${service.products.join(', ')}</p>
-                    <p class="detail-meta"><strong>${t('detail_suitable')} :</strong> ${service.suitableFor[lang].join(', ')}</p>
-                    <p class="detail-meta"><strong>${t('detail_stylist')} :</strong> ${stylistNames}</p>
-                    <div class="detail-actions">
-                        <button class="btn btn-sm btn-secondary" onclick="window._toggleFavorite('${service.id}')">${appState.favorites.includes(service.id) ? t('detail_saved') : t('detail_save')}</button>
-                        <button class="btn btn-sm btn-secondary" onclick="window._openTimeSlotPicker()">${t('detail_slots')}</button>
-                        <button class="btn btn-sm btn-primary" onclick="window._continueToDetails()">${t('detail_book')}</button>
-                    </div>`;
-                expansion.classList.add('active');
-                expansion.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); if (!isMobileView()) { document
-                        .getElementById('bookingEmptyState').classList.add('hidden');
-                    document.getElementById('bookingForm').classList.remove('hidden');
-                    document.getElementById('bookingService').value =
-                        `${service.name[lang]} — ${service.price.toLocaleString()} FCFA`;
-                    populateStylistDropdown('bookingStylist', service);
-                    populateTimeDropdown('bookingTime', service);
-                    document.getElementById('bookingPanel').classList.remove('collapsed');
-                    document.getElementById('bookingPanel').scrollIntoView({ behavior: 'smooth', block: 'start' }); } }
+            /* ================================================================
+               BOOKING FLOW
+               ================================================================ */
+            function openServiceDetail(serviceId) {
+                try {
+                    const service = SERVICES.find(s => s.id === serviceId); if (!service) return;
+                    appState.booking.service = service;
+                    appState.ui.serviceDetailOpen = serviceId;
+                    appState.booking.step = 'detail'; const lang = appState.language; const expansion = document
+                        .getElementById('serviceDetailExpansion'); if (!expansion) return;
+                    document.querySelectorAll('.service-card').forEach(c => c.classList.remove('selected'));
+                    const card = document.querySelector(`[data-service-id="${serviceId}"]`); if (card) { card
+                            .classList.add('selected');
+                        card.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); } const stylistNames = service
+                        .stylists.map(sid => { const st = STYLISTS.find(s => s.id === sid); return st ? st.name :
+                            sid; }).join(', ');
+                    expansion.innerHTML = `
+                        <h4 style="font-family:var(--font-display);font-size:1.1rem;color:var(--dark);margin-bottom:8px;">${sanitize(service.name[lang])}</h4>
+                        <p class="detail-desc">${sanitize(service.description[lang])}</p>
+                        <p class="detail-meta"><strong>${t('detail_products')} :</strong> ${service.products.join(', ')}</p>
+                        <p class="detail-meta"><strong>${t('detail_suitable')} :</strong> ${service.suitableFor[lang].join(', ')}</p>
+                        <p class="detail-meta"><strong>${t('detail_stylist')} :</strong> ${stylistNames}</p>
+                        <div class="detail-actions">
+                            <button class="btn btn-sm btn-secondary" id="detailFavBtn">${appState.favorites.includes(serviceId) ? t('detail_saved') : t('detail_save')}</button>
+                            <button class="btn btn-sm btn-secondary" id="detailSlotsBtn">${t('detail_slots')}</button>
+                            <button class="btn btn-sm btn-primary" id="detailBookBtn">${t('detail_book')}</button>
+                        </div>`;
+                    expansion.classList.add('active');
+                    expansion.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+                    document.getElementById('detailFavBtn').addEventListener('click', () => toggleFavorite(
+                        serviceId));
+                    document.getElementById('detailSlotsBtn').addEventListener('click', openTimeSlotPicker);
+                    document.getElementById('detailBookBtn').addEventListener('click', continueToDetails); if (!
+                        isMobileView()) { document.getElementById('bookingEmptyState').classList.add(
+                            'hidden');
+                        document.getElementById('bookingForm').classList.remove('hidden');
+                        document.getElementById('bookingService').value =
+                            `${service.name[lang]} — ${service.price.toLocaleString()} FCFA`;
+                        populateStylistDropdown('bookingStylist', service);
+                        populateTimeDropdown('bookingTime', service);
+                        document.getElementById('bookingPanel').classList.remove('collapsed'); }
+                } catch (e) { console.error('openServiceDetail error:', e);
+                    showToast(t('toast_error')); }
+            }
 
             function openTimeSlotPicker() { const service = appState.booking.service; if (!service) return;
                 appState.booking.step = 'availability';
@@ -2617,66 +2745,62 @@
                 picker.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); const today = new Date()
                     .toISOString().split('T')[0];
                 document.getElementById('bookingDate').setAttribute('min', today);
-                document.getElementById('bsDate').setAttribute('min', today); const slots = generateTimeSlots(
-                service, today);
-                grid.innerHTML = slots.map(s => `
-                    <button type="button" class="time-slot-btn ${!s.available ? (s.past ? 'blocked' : 'unavailable') : ''}" data-time="${s.time}" ${!s.available ? 'disabled' : ''} onclick="${s.available ? `window._selectTimeSlot('${s.time}')` : ''}">${formatTime(s.time)}</button>
-                `).join(''); const closingTime = formatTime(CONFIG.salon.closingTime); const lastSlotTime = slots
-                    .length > 0 ? formatTime(slots[slots.length - 1].time) : '';
-                info.textContent = t('timeslot_last_slot', { time: lastSlotTime, closing: closingTime });
+                document.getElementById('bsDate').setAttribute('min', today);
+                refreshTimeSlots(today);
                 continueBtn.style.display = 'none';
                 ['bookingDate', 'bsDate'].forEach(id => { const input = document.getElementById(id); if (
                     input) { input.value = today;
-                        input.addEventListener('change', () => refreshTimeSlots(input.value)); } }); }
+                        input.addEventListener('change', () => refreshTimeSlots(input.value)); } });
+                document.getElementById('timeSlotGrid').addEventListener('click', (e) => { const btn = e.target
+                        .closest('.time-slot-btn'); if (btn && !btn.disabled) selectTimeSlot(btn.dataset
+                        .time); });
+            }
 
             function refreshTimeSlots(dateStr) { const service = appState.booking.service; if (!service || !dateStr)
             return; const grid = document.getElementById('timeSlotGrid'); const info = document.getElementById(
                     'timeSlotInfo'); if (!grid) return; const slots = generateTimeSlots(service,
                 dateStr);
                 grid.innerHTML = slots.map(s => `
-                    <button type="button" class="time-slot-btn ${!s.available ? (s.past ? 'blocked' : 'unavailable') : ''}" data-time="${s.time}" ${!s.available ? 'disabled' : ''} onclick="${s.available ? `window._selectTimeSlot('${s.time}')` : ''}">${formatTime(s.time)}</button>
+                    <button type="button" class="time-slot-btn ${!s.available ? (s.past ? 'blocked' : 'unavailable') : ''}" data-time="${s.time}" ${!s.available ? 'disabled' : ''}>${formatTime(s.time)}</button>
                 `).join(''); const closingTime = formatTime(CONFIG.salon.closingTime); const lastSlotTime = slots
                     .length > 0 ? formatTime(slots[slots.length - 1].time) : ''; if (info) info.textContent = t(
                         'timeslot_last_slot', { time: lastSlotTime, closing: closingTime });
                 appState.booking.timeSlot = null;
-                document.getElementById('timeSlotContinue').style.display = 'none';
-                document.querySelectorAll('.time-slot-btn.selected').forEach(b => b.classList.remove('selected')); }
+                document.getElementById('timeSlotContinue').style.display = 'none'; }
 
-            function selectTimeSlot(time) {
-                appState.booking.timeSlot = time;
-                document.querySelectorAll('.time-slot-btn').forEach(b => { b.classList.toggle('selected', b
-                    .getAttribute('data-time') === time); });
+            function selectTimeSlot(time) { appState.booking.timeSlot = time;
+                document.querySelectorAll('.time-slot-btn').forEach(b => { b.classList.toggle('selected', b.dataset
+                        .time === time); });
                 document.getElementById('timeSlotContinue').style.display = 'inline-flex';
                 ['bookingTime', 'bsTime'].forEach(id => { const select = document.getElementById(id); if (
                     select) select.value = time; }); }
 
             function continueToDetails() { if (!appState.booking.timeSlot) return;
                 appState.booking.step = 'details';
-                document.getElementById('timeSlotPicker').classList.remove('active'); if (isMobileView()) {
-                    openBottomSheet(); } else { document.getElementById('bookingForm').scrollIntoView({ behavior: 'smooth',
-                        block: 'start' }); } }
+                document.getElementById('timeSlotPicker').classList.remove('active'); if (isMobileView())
+                openBottomSheet();
+            else document.getElementById('bookingForm').scrollIntoView({ behavior: 'smooth', block: 'start' }); }
 
             function populateStylistDropdown(selectId, service) { const select = document.getElementById(
                 selectId); if (!select || !service) return; const lang = appState.language;
                 select.innerHTML = `<option value="">${t('form_no_preference')}</option>`;
-                service.stylists.forEach(sid => { const st = STYLISTS.find(s => s.id === sid); if (st) { select
+                service.stylists.forEach(sid => { const st = STYLISTS.find(s => s.id === sid); if (st) select
                         .innerHTML +=
-                        `<option value="${st.id}">${sanitize(st.name)} — ${sanitize(st.role[lang])}</option>`; } }); if (
-                    service.stylists.length > 1) { select.innerHTML +=
-                    `<option value="equipe">${lang === 'fr' ? 'Équipe Bella & Co' : 'Bella & Co Team'}</option>`; } }
+                        `<option value="${st.id}">${sanitize(st.name)} — ${sanitize(st.role[lang])}</option>`; }); if (
+                    service.stylists.length > 1) select.innerHTML +=
+                    `<option value="equipe">${lang === 'fr' ? 'Équipe Bella & Co' : 'Bella & Co Team'}</option>`; }
 
             function populateTimeDropdown(selectId, service) { const select = document.getElementById(selectId); if (
-                    !select || !service) return; const today = new Date().toISOString().split('T')[0]; const slots =
-                    generateTimeSlots(service, today); const lang = appState.language;
+                    !select || !service) return; const slots = generateTimeSlots(service, new Date().toISOString()
+                    .split('T')[0]);
                 select.innerHTML = `<option value="">${t('form_select_time')}</option>` + slots.filter(s => s
                     .available).map(s => `<option value="${s.time}">${formatTime(s.time)}</option>`).join(''); }
 
             function openBottomSheet() { if (!isMobileView()) return; const service = appState.booking.service; if (
                     !service) return;
-                appState.ui.bottomSheetOpen = true; const sheet = document.getElementById('bottomSheet'); const
-                    backdrop = document.getElementById('bottomSheetBackdrop');
-                sheet.classList.add('active');
-                backdrop.classList.add('active');
+                appState.ui.bottomSheetOpen = true;
+                document.getElementById('bottomSheet').classList.add('active');
+                document.getElementById('bottomSheetBackdrop').classList.add('active');
                 document.body.style.overflow = 'hidden';
                 document.getElementById('bsService').value =
                     `${service.name[appState.language]} — ${service.price.toLocaleString()} FCFA`;
@@ -2688,12 +2812,11 @@
                 document.getElementById('floatingMobileBar').style.opacity = '0';
                 document.getElementById('floatingMobileBar').style.pointerEvents = 'none'; }
 
-            function closeBottomSheet() { const sheet = document.getElementById('bottomSheet'); const backdrop =
-                    document.getElementById('bottomSheetBackdrop'); const hasData = document.getElementById('bsName')
-                    .value || document.getElementById('bsDate').value; if (hasData && !confirm(t(
-                        'bottom_sheet_close_warning'))) return;
-                sheet.classList.remove('active');
-                backdrop.classList.remove('active');
+            function closeBottomSheet() { const hasData = document.getElementById('bsName').value || document
+                    .getElementById('bsDate').value; if (hasData && !confirm(t('bottom_sheet_close_warning')))
+                return;
+                document.getElementById('bottomSheet').classList.remove('active');
+                document.getElementById('bottomSheetBackdrop').classList.remove('active');
                 document.body.style.overflow = '';
                 appState.ui.bottomSheetOpen = false;
                 document.getElementById('floatingMobileBar').style.opacity = '1';
@@ -2703,9 +2826,8 @@
                     .customerName) return false;
                 appState.booking.step = 'review';
                 appState.ui.reviewCardOpen = true; const lang = appState.language; const stylistName = b.stylist ? (
-                    STYLISTS.find(s => s.id === b.stylist)?.name || b.stylist) : t('form_no_preference'); const
-                    content = document.getElementById('reviewContent');
-                content.innerHTML = `
+                    STYLISTS.find(s => s.id === b.stylist)?.name || b.stylist) : t('form_no_preference');
+                document.getElementById('reviewContent').innerHTML = `
                     <div class="review-item"><span class="review-icon">💇‍♀️</span><div><strong>${sanitize(b.service.name[lang])}</strong><br><small>${b.service.price.toLocaleString()} FCFA • ${b.service.duration} min</small></div></div>
                     <div class="review-item"><span class="review-icon">📅</span><div>${sanitize(formatDate(b.date))}</div></div>
                     <div class="review-item"><span class="review-icon">🕐</span><div>${sanitize(formatTime(b.timeSlot))}</div></div>
@@ -2718,16 +2840,21 @@
                 document.body.style.overflow = '';
                 appState.ui.reviewCardOpen = false; }
 
-            function confirmBooking() { const message = buildWhatsAppMessage(); if (!message) return;
-                appState.booking.step = 'confirmed';
-                closeReviewCard(); if (isMobileView()) { closeBottomSheet(); } if (isDesktopDevice()) { document
-                    .getElementById('whatsappChoiceOverlay').classList.add('active');
-                    document.body.style.overflow = 'hidden';
-                    appState.ui.desktopWhatsAppModalOpen = true;
-                    document.getElementById('whatsappChoiceOverlay').dataset.message = message; } else {
-                    openWhatsApp(message);
-                    showConfirmation(); }
-                setTimeout(() => { clearBookingData(); }, 30000); }
+            function confirmBooking() {
+                try {
+                    const message = buildWhatsAppMessage(); if (!message) return;
+                    appState.booking.step = 'confirmed';
+                    closeReviewCard(); if (isMobileView()) closeBottomSheet(); if (isDesktopDevice()) { document
+                        .getElementById('whatsappChoiceOverlay').classList.add('active');
+                        document.body.style.overflow = 'hidden';
+                        appState.ui.desktopWhatsAppModalOpen = true;
+                        document.getElementById('whatsappChoiceOverlay').dataset.message = message;
+                        disableWhatsAppChoiceButtons(false); } else { openWhatsApp(message);
+                        showConfirmation(); }
+                    setTimeout(clearBookingData, 30000);
+                } catch (e) { console.error('confirmBooking error:', e);
+                    showToast(t('toast_error')); }
+            }
 
             function clearBookingData() { appState.booking = { service: null, date: null, timeSlot: null, stylist: null,
                     customerName: '', step: 'idle' };
@@ -2736,13 +2863,13 @@
                 document.getElementById('serviceDetailExpansion').classList.remove('active');
                 document.getElementById('timeSlotPicker').classList.remove('active');
                 document.querySelectorAll('.service-card').forEach(c => c.classList.remove('selected'));
-                ['bookingForm', 'bottomSheetForm'].forEach(id => { const form = document.getElementById(id); if (
-                    form) form.reset(); }); }
+                ['bookingForm', 'bottomSheetForm'].forEach(id => { const f = document.getElementById(id); if (
+                    f) f.reset(); });
+                appState.ui.serviceDetailOpen = null; }
 
             function showConfirmation() { const b = appState.booking; if (!b.service) return;
-                appState.ui.confirmationOpen = true; const lang = appState.language; const details = document
-                    .getElementById('confirmationDetails');
-                details.innerHTML = `
+                appState.ui.confirmationOpen = true; const lang = appState.language;
+                document.getElementById('confirmationDetails').innerHTML = `
                     <p><strong>${sanitize(b.service.name[lang])}</strong> — ${b.service.price.toLocaleString()} FCFA</p>
                     <p>📅 ${sanitize(formatDate(b.date))} • 🕐 ${sanitize(formatTime(b.timeSlot))}</p>
                     ${b.stylist ? `<p>👩‍🦱 ${sanitize(STYLISTS.find(s=>s.id===b.stylist)?.name || b.stylist)}</p>` : ''}
@@ -2750,32 +2877,23 @@
                 document.getElementById('confirmationOverlay').classList.add('active');
                 document.body.style.overflow = 'hidden'; }
 
-            function toggleFavorite(serviceId) { const idx = appState.favorites.indexOf(serviceId); if (idx > -1) {
-                    appState.favorites.splice(idx, 1); } else { if (appState.favorites.length >=
-                    3) { appState.favorites.shift(); }
-                    appState.favorites.push(serviceId); }
+            function toggleFavorite(serviceId) { const idx = appState.favorites.indexOf(serviceId); if (idx >
+            -1) appState.favorites.splice(idx, 1); else { if (appState.favorites.length >= 3) appState
+                    .favorites.shift();
+                appState.favorites.push(serviceId); }
                 safeStorage('set', 'bella_favorites', JSON.stringify(appState.favorites));
-                updateFavoritesBar(); if (appState.ui.serviceDetailOpen === serviceId) { openServiceDetail(
-                serviceId); }
+                updateFavoritesBar(); if (appState.ui.serviceDetailOpen === serviceId) openServiceDetail(
+                serviceId);
                 renderServiceCards(); }
 
-            function handleWhatsAppWeb() { const overlay = document.getElementById('whatsappChoiceOverlay'); const
-                    message = overlay.dataset.message || buildWhatsAppMessage();
-                openWhatsApp(message);
-                overlay.classList.remove('active');
-                document.body.style.overflow = '';
-                appState.ui.desktopWhatsAppModalOpen = false;
-                showConfirmation(); }
+            function disableWhatsAppChoiceButtons(disabled) { ['whatsappWebBtn', 'whatsappCopyBtn',
+                    'whatsappCancelBtn'
+                ].forEach(id => { const btn = document.getElementById(id); if (btn) btn.disabled =
+                    disabled; }); if (disabled) setTimeout(() => disableWhatsAppChoiceButtons(false), 1500); }
 
-            function handleWhatsAppCopy() { const overlay = document.getElementById('whatsappChoiceOverlay'); const
-                    message = overlay.dataset.message || buildWhatsAppMessage();
-                navigator.clipboard.writeText(message).then(() => { showToast(t('toast_copied')); }).catch(() => {
-                    showToast(t('toast_error')); });
-                overlay.classList.remove('active');
-                document.body.style.overflow = '';
-                appState.ui.desktopWhatsAppModalOpen = false;
-                showConfirmation(); }
-
+            /* ================================================================
+               UI CONTROLS
+               ================================================================ */
             function toggleMobileMenu() { appState.ui.mobileMenuOpen = !appState.ui.mobileMenuOpen;
                 document.getElementById('hamburger').classList.toggle('active', appState.ui.mobileMenuOpen);
                 document.getElementById('mobileMenu').classList.toggle('active', appState.ui.mobileMenuOpen);
@@ -2787,53 +2905,47 @@
                 document.getElementById('hamburger').classList.remove('active');
                 document.getElementById('mobileMenu').classList.remove('active');
                 document.getElementById('mobileOverlay').classList.remove('active');
-                document.body.style.overflow = '';
-                document.getElementById('hamburger').setAttribute('aria-expanded', 'false'); }
+                document.body.style.overflow = ''; }
 
             function openLightbox(index) { appState.ui.lightboxOpen = true;
                 appState.ui.lightboxIndex = index;
                 document.getElementById('lightbox').classList.add('active');
-                document.body.style.overflow = 'hidden'; const lightboxImage = document.getElementById(
-                'lightboxImage'); if (lightboxImage && CONFIG.unsplash.gallery[index]) { lightboxImage.src =
-                    CONFIG.unsplash.gallery[index].replace('w=400', 'w=800');
-                lightboxImage.alt = `Image ${index + 1}`; } const service = SERVICES.find(s => s.galleryIndex ===
-                    index); const link = document.getElementById('lightboxServiceLink'); if (service) { link.style
-                    .display = 'inline-block';
-                link.onclick = () => { closeLightbox();
-                    openServiceDetail(service.id); }; } else { link.style.display = 'none'; } }
+                document.body.style.overflow = 'hidden';
+                document.getElementById('lightboxImage').src = CONFIG.unsplash.gallery[index].replace('w=400',
+                    'w=800'); const service = SERVICES.find(s => s.galleryIndex === index);
+                document.getElementById('lightboxServiceLink').style.display = service ? 'inline-block' :
+                    'none'; if (service) document.getElementById('lightboxServiceLink').onclick = () => {
+                    closeLightbox();
+                    openServiceDetail(service.id); }; }
 
             function closeLightbox() { document.getElementById('lightbox').classList.remove('active');
                 document.body.style.overflow = '';
                 appState.ui.lightboxOpen = false; }
 
             function openPolicyModal(section = 'annulation') { appState.ui.policyModalOpen = true;
-                appState.ui.policyModalSection = section;
                 document.getElementById('policyModalOverlay').classList.add('active');
-                document.body.style.overflow = 'hidden'; const sectionEl = document.getElementById(
-                    'policySection' + section.charAt(0).toUpperCase() + section.slice(1)); if (
-                sectionEl) sectionEl.scrollIntoView({ behavior: 'smooth' }); }
+                document.body.style.overflow = 'hidden'; const el = document.getElementById('policySection' + section
+                    .charAt(0).toUpperCase() + section.slice(1)); if (el) el.scrollIntoView({ behavior: 'smooth' }); }
 
             function closePolicyModal() { document.getElementById('policyModalOverlay').classList.remove('active');
-                document.body.style.overflow = '';
-                appState.ui.policyModalOpen = false; }
-
-            function updateScrollSpy() { const sections = document.querySelectorAll('section[id]'); const navLinks =
-                    document.querySelectorAll('.nav-links a'); let current = '';
-                sections.forEach(section => { const rect = section.getBoundingClientRect(); if (rect.top <=
-                    100) current = section.id; });
-                navLinks.forEach(link => { link.classList.toggle('active', link.getAttribute('href') ===
-                        `#${current}`); }); }
+                document.body.style.overflow = ''; }
 
             function scrollToTop() { window.scrollTo({ top: 0, behavior: 'smooth' }); }
 
             function updateFloatingBar() { if (!isMobileView()) return; const bar = document.getElementById(
                     'floatingMobileBar'); const heroCta = document.getElementById('heroCta'); if (!bar || !
-                heroCta) return; const heroRect = heroCta.getBoundingClientRect(); const isVisible = heroRect
-                    .bottom > 0; if (isVisible && !appState.ui.bottomSheetOpen) { bar.style.opacity = '0';
+                heroCta) return; const visible = heroCta.getBoundingClientRect().bottom > 0; if (visible && !
+                    appState.ui.bottomSheetOpen) { bar.style.opacity = '0';
                     bar.style.pointerEvents = 'none'; } else if (!appState.ui.bottomSheetOpen) { bar.style.opacity =
                         '1';
                     bar.style.pointerEvents = 'auto'; } }
 
+            function updateOnlineStatus() { const offline = !isOnline();
+                document.getElementById('offlineIndicator').classList.toggle('active', offline); }
+
+            /* ================================================================
+               CONTACT FORM
+               ================================================================ */
             function initContactForm() { const form = document.getElementById('contactForm'); if (!form)
             return;
                 form.addEventListener('submit', async (e) => { e.preventDefault(); const now = Date
@@ -2841,109 +2953,179 @@
                             appState.contactSubmissions >= 5) { showToast(t('toast_contact_limit')); return; } } else {
                         appState.contactSubmissions = 0;
                         appState.contactSubmissionReset = now + 3600000; } const honeypot = form.querySelector(
-                        'input[name="_honeypot"]'); if (honeypot && honeypot.value) { showToast(t(
+                        '[name="_honeypot"]'); if (honeypot && honeypot.value) { showToast(t(
                         'toast_contact_success')); return; }
-                    appState.contactSubmissions++; const formData = new FormData(form); if (CONFIG.salon
-                        .formspreeEndpoint === 'YOUR_FORMSPREE_ENDPOINT') { const name = formData.get(
-                            'name') || ''; const phone = formData.get('phone') || ''; const email = formData
-                            .get('email') || ''; const message = formData.get('message') || ''; const
-                            waMessage =
-                            `Bonjour Bella & Co,\n\nJe souhaite vous contacter :\n\nNom : ${name}\nTéléphone : ${phone}\nEmail : ${email}\nMessage : ${message}\n\nMerci.`;
-                        openWhatsApp(waMessage);
+                    appState.contactSubmissions++; const fd = new FormData(form); if (CONFIG.salon
+                        .formspreeEndpoint === 'YOUR_FORMSPREE_ENDPOINT') {
+                        openWhatsApp(
+                            `Bonjour Bella & Co,\n\nJe souhaite vous contacter :\n\nNom : ${fd.get('name')}\nTéléphone : ${fd.get('phone')}\nEmail : ${fd.get('email')}\nMessage : ${fd.get('message')}\n\nMerci.`
+                            );
                         showToast(t('toast_contact_success'));
-                        form.reset(); return; } try { const response = await fetch(
+                        form.reset(); return; } try { const res = await fetch(
                             `https://formspree.io/f/${CONFIG.salon.formspreeEndpoint}`, { method: 'POST',
-                                body: formData, headers: { 'Accept': 'application/json' } }); if (response
-                            .ok) { showToast(t('toast_contact_success'));
-                            form.reset(); } else { showToast(t('toast_error')); } } catch (error) { showToast(t(
-                            'toast_error')); } }); }
+                                body: fd, headers: { 'Accept': 'application/json' } }); if (res.ok) { showToast(
+                                t('toast_contact_success'));
+                            form.reset(); } else showToast(t('toast_error')); } catch (err) { showToast(t(
+                            'toast_error')); } });
+            }
 
-            function loadFavorites() { try { const raw = safeStorage('get', 'bella_favorites'); if (!raw) return [];
-                    const parsed = JSON.parse(raw); if (!Array.isArray(parsed)) return []; return parsed.filter(
-                        id => SERVICES.some(s => s.id === id)); } catch (e) { return []; } }
+            /* ================================================================
+               EVENT DELEGATION
+               ================================================================ */
+            function setupEventDelegation() {
+                document.getElementById('servicesGrid').addEventListener('click', (e) => { const card = e.target
+                        .closest('.service-card'); if (card) openServiceDetail(card.dataset
+                    .serviceId); });
+                document.getElementById('galleryGrid').addEventListener('click', (e) => { const item = e.target
+                        .closest('.gallery-item'); if (item) openLightbox(parseInt(item.dataset
+                    .galleryIndex)); });
+            }
 
-            function init() { const savedLang = safeStorage('get', 'bella_lang'); if (savedLang && (savedLang ===
-                        'fr' || savedLang === 'en')) { appState.language = savedLang; }
+            /* ================================================================
+               PWA — SERVICE WORKER
+               ================================================================ */
+            function registerServiceWorker() {
+                if (!('serviceWorker' in navigator)) return;
+                const swCode = `
+                    const CACHE_NAME = 'bella-co-${CONFIG.cacheVersion}';
+                    const URLS_TO_CACHE = [
+                        location.href,
+                        '${CONFIG.unsplash.hero}',
+                        ${JSON.stringify(CONFIG.unsplash.gallery)},
+                        'https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@400;600;700&display=swap&subset=latin',
+                    ];
+                    self.addEventListener('install', (e) => {
+                        e.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(URLS_TO_CACHE).catch(() => {})));
+                        self.skipWaiting();
+                    });
+                    self.addEventListener('activate', (e) => {
+                        e.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => k !== CACHE_NAME).map(k => caches.delete(k)))));
+                        self.clients.claim();
+                    });
+                    self.addEventListener('fetch', (e) => {
+                        e.respondWith(
+                            caches.match(e.request).then(cached =>
+                                cached || fetch(e.request).then(response => {
+                                    if (response.ok && e.request.method === 'GET') {
+                                        const clone = response.clone();
+                                        caches.open(CACHE_NAME).then(cache => cache.put(e.request, clone));
+                                    }
+                                    return response;
+                                }).catch(() => cached || new Response('Offline', { status: 503 }))
+                            )
+                        );
+                    });`;
+                const blob = new Blob([swCode], { type: 'application/javascript' });
+                const swUrl = URL.createObjectURL(blob);
+                navigator.serviceWorker.register(swUrl).catch(() => {});
+            }
+
+            /* ================================================================
+               INITIALIZATION
+               ================================================================ */
+            function init() {
+                const savedLang = safeStorage('get', 'bella_lang');
+                if (savedLang === 'fr' || savedLang === 'en') appState.language = savedLang;
                 setLanguage(appState.language);
-                appState.favorites = loadFavorites();
+                appState.favorites = (() => { try { const raw = safeStorage('get', 'bella_favorites'); if (!raw)
+                        return []; const parsed = JSON.parse(raw); return Array.isArray(parsed) ? parsed
+                        .filter(id => SERVICES.some(s => s.id === id)) : []; } catch (e) { return []; } })();
                 renderServiceCards();
                 renderTeamCards();
                 renderGallery();
                 renderTestimonials();
                 renderFAQ();
                 updateFavoritesBar();
+                setupEventDelegation();
+
                 document.getElementById('hamburger').addEventListener('click', toggleMobileMenu);
                 document.getElementById('mobileOverlay').addEventListener('click', closeMobileMenu);
-                document.querySelectorAll('#mobileMenu a').forEach(link => { link.addEventListener('click',
-                    closeMobileMenu); });
-                document.querySelectorAll('.lang-toggle').forEach(toggle => { toggle.addEventListener('click', (
-                    e) => { const btn = e.target.closest('button'); if (!btn) return; const lang = btn
-                        .getAttribute('data-lang'); if (lang && lang !== appState.language) setLanguage(
-                            lang); }); });
-                document.getElementById('collapseBookingBtn').addEventListener('click', () => { document
-                    .getElementById('bookingPanel').classList.add('collapsed');
-                    appState.ui.panelCollapsed = true; });
-                document.getElementById('expandBookingBtn').addEventListener('click', () => { document
-                    .getElementById('bookingPanel').classList.remove('collapsed');
-                    appState.ui.panelCollapsed = false; });
-                document.getElementById('heroCta').addEventListener('click', () => { document.getElementById(
-                    'services').scrollIntoView({ behavior: 'smooth' }); });
+                document.querySelectorAll('#mobileMenu a').forEach(l => l.addEventListener('click',
+                closeMobileMenu));
+                document.querySelectorAll('.lang-toggle').forEach(t => t.addEventListener('click', (e) => { const btn =
+                        e.target.closest('button'); if (btn && btn.dataset.lang) setLanguage(btn.dataset
+                    .lang); }));
+                document.getElementById('collapseBookingBtn').addEventListener('click', () => document
+                    .getElementById('bookingPanel').classList.add('collapsed'));
+                document.getElementById('expandBookingBtn').addEventListener('click', () => document.getElementById(
+                    'bookingPanel').classList.remove('collapsed'));
+                document.getElementById('heroCta').addEventListener('click', () => document.getElementById('services')
+                    .scrollIntoView({ behavior: 'smooth' }));
                 document.getElementById('floatingCtaBtn').addEventListener('click', () => { if (appState.booking
-                        .service) { if (isMobileView()) openBottomSheet(); } else { document.getElementById(
-                            'services').scrollIntoView({ behavior: 'smooth' }); } });
+                        .service) { if (isMobileView()) openBottomSheet(); } else document.getElementById(
+                            'services').scrollIntoView({ behavior: 'smooth' }); });
                 document.getElementById('btnBackToTop').addEventListener('click', scrollToTop);
                 document.getElementById('bottomSheetClose').addEventListener('click', closeBottomSheet);
                 document.getElementById('bottomSheetBackdrop').addEventListener('click', closeBottomSheet);
                 document.getElementById('timeSlotContinue').addEventListener('click', continueToDetails);
-                document.getElementById('bookingForm').addEventListener('submit', (e) => { e.preventDefault(); const
-                        serviceEl = document.getElementById('bookingService'); const dateEl = document
-                        .getElementById('bookingDate'); const timeEl = document.getElementById('bookingTime');
-                    const nameEl = document.getElementById('bookingName'); let valid = true;
+
+                const validateAndSubmit = (formId, dateId, timeId, nameId, stylistId) => {
+                    const dateEl = document.getElementById(dateId);
+                    const timeEl = document.getElementById(timeId);
+                    const nameEl = document.getElementById(nameId);
+                    let valid = true;
                     [dateEl, timeEl, nameEl].forEach(el => { const group = el.closest('.form-group'); if (!el
                             .value) { group.classList.add('error');
-                            valid = false; } else { group.classList.remove('error'); } }); if (!valid || !
-                        appState.booking.service) return;
+                            valid = false; } else group.classList.remove('error'); }); if (!valid || !appState
+                        .booking.service) return;
                     appState.booking.date = dateEl.value;
                     appState.booking.timeSlot = timeEl.value;
-                    appState.booking.stylist = document.getElementById('bookingStylist').value || null;
-                    appState.booking.customerName = nameEl.value; if (openReviewCard()) {} });
-                document.getElementById('bottomSheetForm').addEventListener('submit', (e) => { e.preventDefault(); const
-                        dateEl = document.getElementById('bsDate'); const timeEl = document.getElementById(
-                        'bsTime'); const nameEl = document.getElementById('bsName'); let valid = true;
-                    [dateEl, timeEl, nameEl].forEach(el => { const group = el.closest('.form-group'); if (!el
-                            .value) { group.classList.add('error');
-                            valid = false; } else { group.classList.remove('error'); } }); if (!valid || !
-                        appState.booking.service) return;
-                    appState.booking.date = dateEl.value;
-                    appState.booking.timeSlot = timeEl.value;
-                    appState.booking.stylist = document.getElementById('bsStylist').value || null;
-                    appState.booking.customerName = nameEl.value; if (openReviewCard()) {} });
+                    appState.booking.stylist = document.getElementById(stylistId)?.value || null;
+                    appState.booking.customerName = nameEl.value;
+                    openReviewCard();
+                };
+                document.getElementById('bookingForm').addEventListener('submit', (e) => { e.preventDefault();
+                    validateAndSubmit('bookingForm', 'bookingDate', 'bookingTime', 'bookingName',
+                        'bookingStylist'); });
+                document.getElementById('bottomSheetForm').addEventListener('submit', (e) => { e.preventDefault();
+                    validateAndSubmit('bottomSheetForm', 'bsDate', 'bsTime', 'bsName', 'bsStylist'); });
+
                 document.getElementById('reviewModifyBtn').addEventListener('click', closeReviewCard);
                 document.getElementById('reviewConfirmBtn').addEventListener('click', confirmBooking);
                 document.getElementById('reviewCardOverlay').addEventListener('click', (e) => { if (e.target === e
                         .currentTarget) closeReviewCard(); });
-                document.getElementById('whatsappWebBtn').addEventListener('click', handleWhatsAppWeb);
-                document.getElementById('whatsappCopyBtn').addEventListener('click', handleWhatsAppCopy);
-                document.getElementById('whatsappCancelBtn').addEventListener('click', () => { document
-                    .getElementById('whatsappChoiceOverlay').classList.remove('active');
+                document.getElementById('whatsappWebBtn').addEventListener('click', () => {
+                    disableWhatsAppChoiceButtons(true);
+                    handleWhatsAppWeb(); });
+
+                function handleWhatsAppWeb() { const msg = document.getElementById('whatsappChoiceOverlay').dataset
+                        .message || buildWhatsAppMessage();
+                    openWhatsApp(msg);
+                    document.getElementById('whatsappChoiceOverlay').classList.remove('active');
                     document.body.style.overflow = '';
                     appState.ui.desktopWhatsAppModalOpen = false;
-                    showConfirmation(); });
+                    showConfirmation(); }
+                document.getElementById('whatsappCopyBtn').addEventListener('click', () => {
+                    disableWhatsAppChoiceButtons(true);
+                    navigator.clipboard.writeText(document.getElementById('whatsappChoiceOverlay').dataset
+                        .message || buildWhatsAppMessage()).then(() => showToast(t('toast_copied'))).catch(
+                        () => showToast(t('toast_error')));
+                    document.getElementById('whatsappChoiceOverlay').classList.remove('active');
+                    document.body.style.overflow = '';
+                    appState.ui.desktopWhatsAppModalOpen = false;
+                    showConfirmation();
+                });
+                document.getElementById('whatsappCancelBtn').addEventListener('click', () => {
+                    disableWhatsAppChoiceButtons(true);
+                    document.getElementById('whatsappChoiceOverlay').classList.remove('active');
+                    document.body.style.overflow = '';
+                    appState.ui.desktopWhatsAppModalOpen = false;
+                    showConfirmation();
+                });
                 document.getElementById('confirmationCloseBtn').addEventListener('click', () => { document
                     .getElementById('confirmationOverlay').classList.remove('active');
                     document.body.style.overflow = '';
                     appState.ui.confirmationOpen = false;
-                    window.scrollTo({ top: 0, behavior: 'smooth' }); });
+                    scrollToTop(); });
                 document.getElementById('openPolicyModalInline').addEventListener('click', (e) => { e
                 .preventDefault();
                     openPolicyModal('annulation'); });
                 document.getElementById('openPolicyModalInlineMobile').addEventListener('click', (e) => { e
                     .preventDefault();
                     openPolicyModal('annulation'); });
-                document.querySelectorAll('.footer-policy-link').forEach(link => { link.addEventListener('click', (
-                    e) => { e.preventDefault(); const section = link.getAttribute('data-section') ||
-                        'annulation';
-                    openPolicyModal(section); }); });
+                document.querySelectorAll('.footer-policy-link').forEach(l => l.addEventListener('click', (e) => { e
+                        .preventDefault();
+                        openPolicyModal(l.dataset.section || 'annulation'); }));
                 document.getElementById('policyModalClose').addEventListener('click', closePolicyModal);
                 document.getElementById('policyModalOverlay').addEventListener('click', (e) => { if (e.target === e
                         .currentTarget) closePolicyModal(); });
@@ -2951,38 +3133,43 @@
                 document.getElementById('lightbox').addEventListener('click', (e) => { if (e.target === e
                     .currentTarget) closeLightbox(); });
                 document.getElementById('favoritesBar').addEventListener('click', () => { if (appState.favorites
-                        .length > 0) { const firstFav = appState.favorites[0]; const card = document.querySelector(
-                            `[data-service-id="${firstFav}"]`); if (card) card.scrollIntoView({ behavior: 'smooth',
-                            block: 'center' }); } });
-                document.getElementById('leaveReviewLink').addEventListener('click', (e) => { e.preventDefault(); const
-                        message = appState.language === 'fr' ?
+                        .length) { const card = document.querySelector(
+                            `[data-service-id="${appState.favorites[0]}"]`); if (card) card.scrollIntoView(
+                            { behavior: 'smooth', block: 'center' }); } });
+                document.getElementById('leaveReviewLink').addEventListener('click', (e) => { e.preventDefault();
+                    openWhatsApp(appState.language === 'fr' ?
                         'Bonjour Bella & Co ! Je souhaite partager mon expérience :' :
-                        'Hello Bella & Co! I\'d like to share my experience:';
-                    openWhatsApp(message); });
-                window.addEventListener('scroll', debounce(() => { updateScrollSpy();
-                    updateFloatingBar(); const nav = document.getElementById('navbar'); if (window.scrollY >
-                        40) nav.classList.add('scrolled'); else nav.classList.remove('scrolled'); }, 100));
-                document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { if (appState.ui
-                        .lightboxOpen) closeLightbox(); if (appState.ui.reviewCardOpen) closeReviewCard(); if (
-                        appState.ui.confirmationOpen) document.getElementById('confirmationCloseBtn')
-                    .click(); if (appState.ui.desktopWhatsAppModalOpen) document.getElementById(
-                        'whatsappCancelBtn').click(); if (appState.ui.policyModalOpen) closePolicyModal(); if (
-                        appState.ui.mobileMenuOpen) closeMobileMenu(); if (appState.ui.bottomSheetOpen)
-                        closeBottomSheet(); } });
-                initContactForm(); const today = new Date().toISOString().split('T')[0];
-                ['bookingDate', 'bsDate'].forEach(id => { const input = document.getElementById(id); if (
-                input) { input.setAttribute('min', today);
-                    input.value = today; } }); if (!CONFIG.salon.instagramActive) { const instaSection =
-                        document.getElementById('instagramSection'); if (instaSection) { instaSection.querySelector(
-                            'a').style.display = 'none';
-                        instaSection.querySelector('[data-i18n="instagram_coming_soon"]').style.display = 'block'; } }
-                console.log('✨ Bella & Co — Site initialisé avec succès.'); }
-            window._openServiceDetail = openServiceDetail;
-            window._openTimeSlotPicker = openTimeSlotPicker;
-            window._selectTimeSlot = selectTimeSlot;
-            window._continueToDetails = continueToDetails;
-            window._toggleFavorite = toggleFavorite;
-            window._openLightbox = openLightbox;
+                        'Hello Bella & Co! I\'d like to share my experience:'); });
+
+                window.addEventListener('scroll', debounce(() => { const sections = document.querySelectorAll(
+                        'section[id]'); const links = document.querySelectorAll('.nav-links a'); let curr =
+                        ''; sections.forEach(s => { if (s.getBoundingClientRect().top <= 100) curr = s
+                        .id; }); links.forEach(l => l.classList.toggle('active', l.getAttribute(
+                        'href') === `#${curr}`));
+                    updateFloatingBar();
+                    document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 40); },
+                100));
+                document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { if (appState.ui.lightboxOpen)
+                        closeLightbox(); if (appState.ui.reviewCardOpen) closeReviewCard(); if (appState.ui
+                        .confirmationOpen) document.getElementById('confirmationCloseBtn').click(); if (
+                        appState.ui.desktopWhatsAppModalOpen) document.getElementById('whatsappCancelBtn')
+                        .click(); if (appState.ui.policyModalOpen) closePolicyModal(); if (appState.ui
+                        .mobileMenuOpen) closeMobileMenu(); if (appState.ui.bottomSheetOpen)
+                    closeBottomSheet(); } });
+                initContactForm();
+                const today = new Date().toISOString().split('T')[0];
+                ['bookingDate', 'bsDate'].forEach(id => { const el = document.getElementById(id); if (el) { el
+                        .setAttribute('min', today);
+                        el.value = today; } }); if (!CONFIG.salon.instagramActive) { const sec = document
+                        .getElementById('instagramSection'); if (sec) { sec.querySelector('a').style.display =
+                            'none';
+                        sec.querySelector('[data-i18n="instagram_coming_soon"]').style.display = 'block'; } }
+                window.addEventListener('online', updateOnlineStatus);
+                window.addEventListener('offline', updateOnlineStatus);
+                updateOnlineStatus();
+                registerServiceWorker();
+                console.log('✨ Bella & Co — PWA initialisé. Cache: ' + CONFIG.cacheVersion);
+            }
             document.addEventListener('DOMContentLoaded', init);
         })();
     </script>
